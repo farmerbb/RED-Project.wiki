@@ -1,4 +1,4 @@
 Welcome to the RED-Project wiki!
 
 
-This is a test
+This is a test.  [[Test Page]]
