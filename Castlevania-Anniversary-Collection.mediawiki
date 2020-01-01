@@ -1,4 +1,4 @@
-The '''Castlevania Anniversary Collection''' contains several different Castlevania titles for the Game Boy, SNES and Sega Genesis, as well as various bonus content.  The collection can be purchased on Steam [https://store.steampowered.com/app/1018010/Castlevania_Anniversary_Collection/ here].
+The '''Castlevania Anniversary Collection''' contains several different Castlevania titles for the Game Boy, NES, SNES and Sega Genesis, as well as various bonus content.  The collection can be purchased on Steam [https://store.steampowered.com/app/1018010/Castlevania_Anniversary_Collection/ here].
 
 == ROM Extraction Instructions ==
 
