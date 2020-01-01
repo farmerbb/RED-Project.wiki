@@ -25,6 +25,7 @@ Linux:
 |'''Name'''
 |'''System'''
 |'''Verification'''
+|-
 |Castlevania - The Adventure
 |Game Boy
 |''none''
