@@ -1,0 +1,123 @@
+The '''PlayStation Classic''' contains 20 games developed for the Sony PlayStation, as well as BIOS files that can be used inside other PlayStation emulators.
+
+All of the games on the PlayStation Classic are very easily extracted from a stock console using a specially-crafted USB 2.0 flash drive.
+
+== ROM Extraction Instructions ==
+
+'''NOTE:''' If you've installed BleemSync onto your console, these instructions don't apply.  Instead, you should be able to download the games from your console via BleemSync's SFTP connection by browsing to the "gaadata" folder.
+
+''These instructions (and script) are adapted from [https://www.reddit.com/r/PlaystationClassic/comments/a7j80y/backing_up_stock_games/ec4g042/ this Reddit post]''
+
+1. Format a USB 2.0 flash drive as FAT32, and set the volume label as "SONY".  The flash drive must have at least 16GB of space.  (An SD card inserted into a USB 2.0 SD card reader will also work)
+
+* '''NOTE:''' The PlayStation Classic is very picky with regards to USB drives it accepts.  If your drive doesn't seem to work, try another one.  Do note that USB 3.0 devices (with the blue plug) will NOT work.
+
+2. Download [https://gofile.io/?c=loqD1P this zip file] and extract its contents onto the flash drive you just formatted.
+
+3. Turn your PlayStation Classic on, and once it's booted to the main menu, insert the flash drive into port 2 of the console.
+
+4. The screen will fade completely to black as the games start copying to the flash drive.  (This process may take an hour or so to complete)
+
+5. When finished, the console will shut down completely (no HDMI input whatsoever).  The flash drive is now safe to remove.
+
+6. Games will be located inside the "gaadata" folder, in bin/cue format, inside separate numbered folders.  The PlayStation BIOS files will be located inside the "gaadata\system\bios" folder.
+
+== ROM List ==
+
+{|
+|'''Name'''
+|'''System'''
+|'''Verification'''
+|-
+|Battle Arena Toshinden
+|PlayStation
+| ''none''
+|-
+|Cool Boarders 2
+|PlayStation	
+| ''none''
+|-
+|Destruction Derby
+|PlayStation	
+| ''none''
+|-
+|Final Fantasy VII (USA) (Disc 1)
+|PlayStation
+|Redump
+|-
+|Final Fantasy VII (USA) (Disc 2)
+|PlayStation
+|Redump
+|-
+|Final Fantasy VII (USA) (Disc 3)
+|PlayStation
+|Redump
+|-
+|Grand Theft Auto
+|PlayStation	
+| ''none''
+|-
+|I.Q - Intelligent Qube (USA)
+|PlayStation	
+|Redump
+|-
+|Jumping Flash! (Europe)	
+|PlayStation	
+|Redump
+|-
+|Metal Gear Solid (USA) (Disc 1)	
+|PlayStation	
+|Redump
+|-
+|Metal Gear Solid (USA) (Disc 2)
+|PlayStation	
+|Redump
+|-
+|Mr. Driller (USA)	
+|PlayStation	
+|Redump
+|-
+|Oddworld - Abe's Oddysee (Europe)	
+|PlayStation	
+|Redump
+|-
+|Persona (USA)
+|PlayStation	
+|Redump
+|-
+|R4 - Ridge Racer Type 4 (USA)	
+|PlayStation	
+|Redump
+|-
+|Rayman	
+|PlayStation	
+| ''none''
+|-
+|Resident Evil - Director's Cut	
+|PlayStation	
+| ''none''
+|-
+|Super Puzzle Fighter II Turbo	
+|PlayStation	
+| ''none''
+|-
+|Syphon Filter (USA)	
+|PlayStation	
+|Redump
+|-
+|Tekken 3	
+|PlayStation	
+| ''none''
+|-
+|Tom Clancy's Rainbow Six	
+|PlayStation	
+| ''none''
+|-
+|Twisted Metal	
+|PlayStation	
+| ''none''
+|-
+|Wild Arms (USA)	
+|PlayStation	
+|Redump
+|}
