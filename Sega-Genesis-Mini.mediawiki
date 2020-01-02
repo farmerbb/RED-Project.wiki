@@ -1,0 +1,46 @@
+The '''Sega Genesis Mini''' contains 42 games developed for the Sega Genesis, including two exclusive games that have not been released elsewhere, plus a ton of different regional variants of the games contained within.
+
+When modding your Sega Genesis Mini using Project Lunar, a backup is created which contains the entire contents of the Sega Genesis Mini, including every single included game which can be extracted.
+
+== ROM Extraction Instructions ==
+
+1. Download and install .NET Core from https://dotnet.microsoft.com/download
+
+2.Download MArchiveBatchTool from one of these links:
+
+* [https://gofile.io/?c=l7hDjo Windows]
+* [https://gofile.io/?c=gEKmNR Linux]
+
+3. Download and install Project Lunar onto your Sega Genesis Mini
+
+* First, download the installer from [https://modmyclassic.com/project-lunar/#Where_to_Download this link].
+* When the Project Lunar desktop app has been installed, open it and click the "Install/Uninstall" button.
+* Follow the step-by-step instructions for installing Project Lunar onto your Sega Genesis Mini.
+
+4. Locate your Sega Genesis Mini backup (automatically created as part of the Project Lunar install process)
+
+* It should be found inside the "lunar_data\Backup\013" folder inside of the Project Lunar desktop app folder
+* If you can't find it, you can export the backup by opening up the Game Manager and going to Tools -> Advanced -> Export Backup
+
+5. Extract the MArchiveBatchTool zip file and copy alldata.bin and alldata.psb.m from your Project Lunar backup into the extracted directory.
+
+* '''NOTE:''' At this point, Project Lunar is no longer needed.  Feel free to uninstall it from your Sega Genesis Mini if you prefer to keep it stock.
+
+6. Now, open up a command prompt (or shell) inside the MArchiveBatchTool folder, and run this command:
+
+Windows:
+<pre>MArchiveBatchTool.exe fullunpack --keep alldata.psb.m zstd nY/RHn+XH8T77 64</pre>
+Linux:
+<pre>./MArchiveBatchTool fullunpack --keep alldata.psb.m zstd nY/RHn+XH8T77 64</pre>
+
+7. When finished, the ROMs will be located inside of the "alldata.psb.m_extracted\system\roms" folder.
+
+== ROM List ==
+
+WIP
+
+{|
+|'''Name'''
+|'''System'''
+|'''Verification'''
+|}
