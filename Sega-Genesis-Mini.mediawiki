@@ -8,8 +8,8 @@ When modding your Sega Genesis Mini using Project Lunar, a backup is created whi
 
 2. Download MArchiveBatchTool from one of these links:
 
-* [https://gofile.io/?c=l7hDjo Windows]
-* [https://gofile.io/?c=gEKmNR Linux]
+* [https://github.com/farmerbb/RED-Project/releases/download/tools/MArchiveBatchTool-win-x64.zip Windows]
+* [https://github.com/farmerbb/RED-Project/releases/download/tools/MArchiveBatchTool-linux-x64.zip Linux]
 
 3. Download and install Project Lunar onto your Sega Genesis Mini
 
