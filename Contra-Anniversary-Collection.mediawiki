@@ -8,8 +8,8 @@ All of the console games included in this collection can be extracted.  (The arc
 
 2. Download MArchiveBatchTool from one of these links:
 
-* [https://gofile.io/?c=l7hDjo Windows]
-* [https://gofile.io/?c=gEKmNR Linux]
+* [https://github.com/farmerbb/RED-Project/releases/download/tools/MArchiveBatchTool-win-x64.zip Windows]
+* [https://github.com/farmerbb/RED-Project/releases/download/tools/MArchiveBatchTool-linux-x64.zip Linux]
 
 3. Extract the zip file and copy alldata.bin and alldata.psb.m from your Contra Anniversary Collection install into the extracted directory.
 
