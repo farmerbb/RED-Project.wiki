@@ -12,7 +12,7 @@ All of the games on the PlayStation Classic are very easily extracted from a sto
 
 * '''NOTE:''' The PlayStation Classic is very picky with regards to USB drives it accepts.  If your drive doesn't seem to work, try another one.  Do note that USB 3.0 devices (with the blue plug) will NOT work.
 
-2. Download [https://gofile.io/?c=loqD1P this zip file] and extract its contents onto the flash drive you just formatted.
+2. Download [https://github.com/farmerbb/RED-Project/releases/download/tools/PSClassic-gaadata-copier.zip this zip file] and extract its contents onto the flash drive you just formatted.
 
 3. Turn your PlayStation Classic on, and once it's booted to the main menu, insert the flash drive into port 2 of the console.
 
