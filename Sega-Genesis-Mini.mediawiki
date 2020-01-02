@@ -6,7 +6,7 @@ When modding your Sega Genesis Mini using Project Lunar, a backup is created whi
 
 1. Download and install .NET Core from https://dotnet.microsoft.com/download
 
-2.Download MArchiveBatchTool from one of these links:
+2. Download MArchiveBatchTool from one of these links:
 
 * [https://gofile.io/?c=l7hDjo Windows]
 * [https://gofile.io/?c=gEKmNR Linux]
@@ -30,6 +30,7 @@ When modding your Sega Genesis Mini using Project Lunar, a backup is created whi
 
 Windows:
 <pre>MArchiveBatchTool.exe fullunpack --keep alldata.psb.m zstd nY/RHn+XH8T77 64</pre>
+
 Linux:
 <pre>./MArchiveBatchTool fullunpack --keep alldata.psb.m zstd nY/RHn+XH8T77 64</pre>
 
