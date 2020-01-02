@@ -1,5 +1,7 @@
 The '''Contra Anniversary Collection''' contains several different Contra titles for the Game Boy, NES, SNES and Sega Genesis, as well as various bonus content.  The collection can be purchased on Steam [https://store.steampowered.com/app/1018020/Contra_Anniversary_Collection/ here].
 
+All of the console games included in this collection can be extracted.  (The arcade versions of Contra, included on this compilation, are not extractable using these instructions.)
+
 == ROM Extraction Instructions ==
 
 1. Download and install .NET Core from https://dotnet.microsoft.com/download
