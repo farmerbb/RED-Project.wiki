@@ -1,4 +1,4 @@
-'''Disney Classic Games: Aladdin and The Lion King''' contains various versions of ''Aladdin'' and ''The Lion King'' for the Game Boy, SNES and Sega Genesis, as well as various bonus content.  The collection can be purchased on [https://store.steampowered.com/app/1126190/Disney_Classic_Games_Aladdin_and_The_Lion_King/ Steam] and [https://www.gog.com/game/disney_classic_games_aladdin_and_the_lion_king GOG].
+'''Disney Classic Games: Aladdin and The Lion King''' contains various versions of Aladdin and The Lion King for the Game Boy, SNES and Sega Genesis, as well as various bonus content.  The collection can be purchased on [https://store.steampowered.com/app/1126190/Disney_Classic_Games_Aladdin_and_The_Lion_King/ Steam] and [https://www.gog.com/game/disney_classic_games_aladdin_and_the_lion_king GOG].
 
 All of the games that come in this collection can be extracted, including the exclusive "Final Cut" version of Aladdin for the Sega Genesis.
 
@@ -59,4 +59,4 @@ All of the games that come in this collection can be extracted, including the ex
 | ''none''
 |}
 
-'''NOTE:''' Three additional files, "agb_boot.bin", "cgb_boot.bin", and "dmg_boot.bin" are also extracted.  These are open-source clones of the Game Boy boot ROMs used by the [https://sameboy.github.io/ SameBoy] emulator.  You may keep these files if you wish, or safely delete them as they can always be redownloaded as part of the SameBoy emulator.
+'''NOTE:''' Three additional files, "agb_boot.bin", "cgb_boot.bin", and "dmg_boot.bin" are also extracted.  These are open-source clones of the Game Boy boot ROMs used by the [https://sameboy.github.io/ SameBoy] emulator.  You may keep these files if you wish, or safely delete them as they can always be redownloaded again as part of the SameBoy emulator.
