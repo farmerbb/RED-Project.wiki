@@ -38,6 +38,7 @@
 * Amiga (Factor 5, Amiga / C64 Forever, Gremlin Graphics World, etc)
 * Sega Genesis (Zero Tolerance + prototype, Red Zone prototype, Tanglewood)
 * Game Boy Color (Daikatana)
+* SNES (Rock 'n Roll Racing)
 
 === Ripping Games from Original Hardware / Media ===
 
