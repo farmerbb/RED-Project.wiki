@@ -32,7 +32,8 @@ In order for Kid Dracula to be playable on standard NES emulators, an additional
 * [http://stahlworks.com/dev/sfk/sfk-linux-64.exe Linux]
 
 2. Assuming you've followed the ROM extraction steps above, navigate to the "alldata.psb.m_extracted\073\script" directory and copy the Swiss File Knife program here.
-* '''Linux only:''' Rename the "sfk-linux-64.exe" file to "sfk" and mark the file as executable.
+
+* '''Additional step for Linux:''' Rename the "sfk-linux-64.exe" file to "sfk" and mark the file as executable.
 
 3. Run the following command:
 
