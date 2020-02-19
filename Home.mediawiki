@@ -11,6 +11,7 @@
 * Mega Man Legacy Collection (Steam)
 * Sega Classics (Palm OS)
 * Sega Genesis Classics (Steam, Amazon - legacy)
+* SNK 40th Anniversary Collection (Steam)
 * The Disney Afternoon Collection (Steam)
 
 === Game ROMs Sold on Steam ===
@@ -37,7 +38,7 @@ See also [https://steamcommunity.com/app/1118310/discussions/0/16431683646540328
 
 === Commercial Games in the Public Domain ===
 
-* Amiga (Factor 5, Amiga / C64 Forever, Gremlin Graphics World, etc)
+* Amiga (Factor 5, Amiga / C64 Forever, Gremlin Graphics World, Putty Squad, etc)
 * Sega Genesis (Zero Tolerance + prototype, Red Zone prototype, Tanglewood)
 * Game Boy Color (Daikatana)
 * SNES (Rock 'n Roll Racing)
