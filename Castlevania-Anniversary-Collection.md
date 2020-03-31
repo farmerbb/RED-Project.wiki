@@ -54,3 +54,6 @@ Linux:
 
 4. You will end up with an SRAM save file, "kid-dracula.sav", to use when playing the extracted Kid Dracula ROM.
 
+## DAT File
+
+[Download](https://raw.githubusercontent.com/farmerbb/RED-Project/master/DAT%20Files/Castlevania%20Anniversary%20Collection.dat)
