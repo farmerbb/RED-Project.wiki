@@ -10,11 +10,11 @@ When modding your Sega Genesis Mini using Project Lunar, a backup is created whi
 
 3. Download [Hakchi](https://github.com/TeamShinkansen/Hakchi2-CE/releases) (use the `hakchi2-ce-<version>-release.zip` download; latest version as of this writing is 3.8.0)
 
-4. Extract Hakchi and open the `hakchi.exe` program.  Go to the Kernel menu, select Advanced, and then select "Dump decrypted system software".  Select a location to save the system dump to, and press Save.
+4. Extract Hakchi and open the `hakchi.exe` program.  Go to the Kernel menu, select Advanced, and then select "Dump decrypted system software".  Select a location to save the `system_software.hsqs` file to, and press Save.
 
 5. Install any drivers that Hakchi requests to be installed, then follow the on-screen instructions for connecting the Sega Genesis Mini to your computer.
 
-6. Once the system software has finished dumping, install [7-Zip](https://www.7-zip.org/download.html), locate the system dump, and extract this file using 7-Zip. This should create a folder called `system_software`.
+6. Once the system software has finished dumping, install [7-Zip](https://www.7-zip.org/download.html), locate the `system_software.hsqs` file, and extract this file using 7-Zip. This should create a folder called `system_software`.
 
 7. Extract the MArchiveBatchTool zip file and copy alldata.bin and alldata.psb.m from the `system_software\usr\game` directory into the MArchiveBatchTool directory.
 
