@@ -4,6 +4,8 @@ When modding your Sega Genesis Mini using Project Lunar, a backup is created whi
 
 ## ROM Extraction Instructions
 
+** NOTE: These steps are currently Windows-only**
+
 1. Download and install .NET Core from https://dotnet.microsoft.com/download
 
 2. Download [MArchiveBatchTool](https://github.com/farmerbb/RED-Project/releases/download/tools/MArchiveBatchTool-win-x64.zip)
@@ -23,3 +25,7 @@ When modding your Sega Genesis Mini using Project Lunar, a backup is created whi
 <pre>MArchiveBatchTool.exe fullunpack --keep alldata.psb.m zstd nY/RHn+XH8T77 64</pre>
 
 7. When finished, the ROMs will be located inside of the "alldata.psb.m_extracted\system\roms" folder.
+
+## DAT File
+
+[Download](https://raw.githubusercontent.com/farmerbb/RED-Project/master/DAT%20Files/Sega%20Genesis%20Mini.dat)
