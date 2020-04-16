@@ -1,19 +1,19 @@
-== Sections (WIP) ==
+## Sections (WIP)
 
-'''Please note that everything is a work-in-progress.'''<br>'''Items that do not already have widely-known documentation are being prioritized first.'''
+**Please note that everything is a work-in-progress.**<br>**Items that do not already have widely-known documentation are being prioritized first.**
 
-=== Mini Classic Consoles ===
+### Mini Classic Consoles
 
 * [[PlayStation Classic]]
 * [[Sega Genesis Mini]]
 
-=== Game Compilations ===
+### Game Compilations
 
 * Activision Anthology (Android)
 * Atari's Greatest Hits (Android, Steam)
-* [[Castlevania Anniversary Collection]] ([https://store.steampowered.com/app/1018010/Castlevania_Anniversary_Collection/ Steam])
-* [[Contra Anniversary Collection]] ([https://store.steampowered.com/app/1018020/Contra_Anniversary_Collection/ Steam])
-* [[Disney Classic Games - Aladdin & Lion King]] ([https://store.steampowered.com/app/1126190/Disney_Classic_Games_Aladdin_and_The_Lion_King/ Steam], [https://www.gog.com/game/disney_classic_games_aladdin_and_the_lion_king GOG])
+* [[Castlevania Anniversary Collection]] ([Steam](https://store.steampowered.com/app/1018010/Castlevania_Anniversary_Collection/))
+* [[Contra Anniversary Collection]] ([Steam](https://store.steampowered.com/app/1018020/Contra_Anniversary_Collection/))
+* [[Disney Classic Games - Aladdin & Lion King]] ([Steam](https://store.steampowered.com/app/1126190/Disney_Classic_Games_Aladdin_and_The_Lion_King/), [GOG](https://www.gog.com/game/disney_classic_games_aladdin_and_the_lion_king))
 * Neo Geo Classic Complete (Humble Bundle, Twitch Prime / GOG - partial)
 * Mega Man Legacy Collection (Steam)
 * Sega Classics (Palm OS)
@@ -21,16 +21,16 @@
 * SNK 40th Anniversary Collection (Steam)
 * The Disney Afternoon Collection (Steam)
 
-=== Game ROMs Sold on Steam ===
+### Game ROMs Sold on Steam
 
 * Bubsy Two-Fur
 * Piko Interactive (Super 3D Noah's Ark, etc)
 * N20 - Nitrous Oxide
 * Wonder Boy - The Dragon's Trap
 
-See also [https://steamcommunity.com/app/1118310/discussions/0/1643168364654032851/ this thread].
+See also [this thread](https://steamcommunity.com/app/1118310/discussions/0/1643168364654032851/).
 
-=== Games Inside Other Games (yo dawg) ===
+### Games Inside Other Games (yo dawg)
 
 * Animal Crossing (GameCube)
 * Metroid Prime (GameCube)
@@ -38,21 +38,21 @@ See also [https://steamcommunity.com/app/1118310/discussions/0/16431683646540328
 * Super Smash Bros. Brawl (Wii)
 * The Bard's Tale (Steam)
 
-=== Commercial Games in the Public Domain ===
+### Commercial Games in the Public Domain
 
 * Amiga (Factor 5, Amiga / C64 Forever, Gremlin Graphics World, Putty Squad, etc)
 * Sega Genesis (Zero Tolerance + prototype, Red Zone prototype, Tanglewood)
 * Game Boy Color (Daikatana)
 * SNES (Rock 'n Roll Racing)
 
-=== Ripping Games from Original Hardware / Media ===
+### Ripping Games from Original Hardware / Media
 
 * CleanRip (Wii)
 * Dreamcast SD Rip
 * Retrode (Sega Genesis, SNES, GB/GBC/GBA, ...)
 * Wii Virtual Console
 
-=== Prototypes & Unreleased Games ===
+### Prototypes & Unreleased Games
 
 * Hidden Palace
 * Sonic Retro
