@@ -2,6 +2,11 @@
 
 '''Please note that everything is a work-in-progress.'''<br>'''Items that do not already have widely-known documentation are being prioritized first.'''
 
+=== Mini Classic Consoles ===
+
+* [[PlayStation Classic]]
+* [[Sega Genesis Mini]]
+
 === Game Compilations ===
 
 * Activision Anthology (Android)
@@ -15,11 +20,6 @@
 * Sega Genesis Classics (Steam, Amazon - legacy)
 * SNK 40th Anniversary Collection (Steam)
 * The Disney Afternoon Collection (Steam)
-
-=== Mini Classic Consoles ===
-
-* [[PlayStation Classic]]
-* [[Sega Genesis Mini]]
 
 === Game ROMs Sold on Steam ===
 
