@@ -1,5 +1,7 @@
 == Sections (WIP) ==
 
+'''Please note that everything is a work-in-progress.  Sections that do not already have widely-known documentation are being prioritized first.'''
+
 === Game Compilations ===
 
 * Activision Anthology (Android)
