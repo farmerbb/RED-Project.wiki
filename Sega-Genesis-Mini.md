@@ -4,7 +4,7 @@ When modding your Sega Genesis Mini using Project Lunar, a backup is created whi
 
 ## ROM Extraction Instructions
 
-**NOTE: These steps are currently Windows-only**
+_**NOTE: These steps are currently Windows-only**_
 
 1. Download and install .NET Core from https://dotnet.microsoft.com/download
 
