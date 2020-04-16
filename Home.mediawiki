@@ -1,6 +1,6 @@
 == Sections (WIP) ==
 
-'''Please note that everything is a work-in-progress.  Sections that do not already have widely-known documentation are being prioritized first.'''
+'''Please note that everything is a work-in-progress.'''<br>'''Items that do not already have widely-known documentation are being prioritized first.'''
 
 === Game Compilations ===
 
@@ -15,6 +15,11 @@
 * Sega Genesis Classics (Steam, Amazon - legacy)
 * SNK 40th Anniversary Collection (Steam)
 * The Disney Afternoon Collection (Steam)
+
+=== Mini Classic Consoles ===
+
+* [[PlayStation Classic]]
+* [[Sega Genesis Mini]]
 
 === Game ROMs Sold on Steam ===
 
@@ -32,11 +37,6 @@ See also [https://steamcommunity.com/app/1118310/discussions/0/16431683646540328
 * Sonic Adventure DX (GameCube)
 * Super Smash Bros. Brawl (Wii)
 * The Bard's Tale (Steam)
-
-=== Mini Classic Consoles ===
-
-* [[PlayStation Classic]]
-* [[Sega Genesis Mini]]
 
 === Commercial Games in the Public Domain ===
 
