@@ -9,33 +9,26 @@ The Atari 2600 and Atari 5200 games, as well as the Atari 5200 BIOS, are contain
 2. Copy the following files elsewhere on your hard drive:
 
 ```
-advnture.bin  canyonb.bin   dodge_em.bin  homerun.bin   pelesocr.bin  rstennis.bin  sq_earth.bin  superbrk.bin
-airseabt.bin  casino.bin    doubdunk.bin  human_cb.bin  quadrun.bin   secretq.bin   sq_fire.bin   surround.bin
-asteroid.bin  centiped.bin  dsrtfalc.bin  indy500.bin   radarlok.bin  sentinel.bin  sq_water.bin  temp2600.bin
-backgamn.bin  circatri.bin  fatalrun.bin  mazecrz.bin   ret2hh.bin    skydiver.bin  starraid.bin  vid_olym.bin
-basketbl.bin  codebrk.bin   flagcap.bin   milliped.bin  rs_baseb.bin  slotmach.bin  starship.bin  vidcheck.bin
-basmath.bin   combat.bin    football.bin  min_golf.bin  rs_footb.bin  slotrace.bin  steplchs.bin  vidchess.bin
-black_j.bin   combat2.bin   golf.bin      misscomm.bin  rs_volly.bin  spacewar.bin  stlrtrak.bin  vidcube.bin
-bowling.bin   concentr.bin  grav2600.bin  nightdrv.bin  rsbasket.bin  sprbaseb.bin  streetrc.bin  vidpin.bin
-braingms.bin  cryscast.bin  hangman.bin   ofthwall.bin  rsboxing.bin  sprfootb.bin  stunt.bin     warl2600.bin
-breakout.bin  demondim.bin  haunthse.bin  outlaw.bin    rssoccer.bin  sprntmas.bin  subcmdr.bin   yar_rev.bin
-SaveMary_NTSC.bin
-```
+advnture.bin  casino.bin    dsrtfalc.bin  mazecrz.bin   rs_baseb.bin       slotmach.bin  steplchs.bin  vidcube.bin
+airseabt.bin  centiped.bin  fatalrun.bin  milliped.bin  rs_footb.bin       slotrace.bin  stlrtrak.bin  vidpin.bin
+asteroid.bin  circatri.bin  flagcap.bin   min_golf.bin  rs_volly.bin       spacewar.bin  streetrc.bin  warl2600.bin
+backgamn.bin  codebrk.bin   football.bin  misscomm.bin  rsbasket.bin       sprbaseb.bin  stunt.bin     yar_rev.bin
+basketbl.bin  combat.bin    golf.bin      nightdrv.bin  rsboxing.bin       sprfootb.bin  subcmdr.bin
+basmath.bin   combat2.bin   grav2600.bin  ofthwall.bin  rssoccer.bin       sprntmas.bin  superbrk.bin
+black_j.bin   concentr.bin  hangman.bin   outlaw.bin    rstennis.bin       sq_earth.bin  surround.bin
+bowling.bin   cryscast.bin  haunthse.bin  pelesocr.bin  SaveMary_NTSC.bin  sq_fire.bin   temp2600.bin
+braingms.bin  demondim.bin  homerun.bin   quadrun.bin   secretq.bin        sq_water.bin  vid_olym.bin
+breakout.bin  dodge_em.bin  human_cb.bin  radarlok.bin  sentinel.bin       starraid.bin  vidcheck.bin
+canyonb.bin   doubdunk.bin  indy500.bin   ret2hh.bin    skydiver.bin       starship.bin  vidchess.bin
 
-"5200" directory:
-
-```
+5200:
 asteroids.bin       final_legacy.bin    missile_command.bin        realsports_soccer.bin  xari_arena.bin
 bios.bin            microgammon.bin     realsports_baseball.bin    realsports_tennis.bin
 centipede.bin       millipede.bin       realsports_basketball.bin  star_raiders.bin
 countermeasure.bin  miniature_golf.bin  realsports_football.bin    super_breakout.bin
-```
 
-"vol3" directory:
-
-```
-asteroids.bin       final_legacy.bin    missile_command.bin        realsports_soccer.bin  xari_arena.bin
-bios.bin            microgammon.bin     realsports_baseball.bin    realsports_tennis.bin
-centipede.bin       millipede.bin       realsports_basketball.bin  star_raiders.bin
-countermeasure.bin  miniature_golf.bin  realsports_football.bin    super_breakout.bin
+vol3:
+adventureii.bin  armambsh.bin  frog_pond_8_27_82.bin  motorodeo_ntsc.bin  seabattle.bin  suprbase.bin    wizard.bin
+airaidrs.bin     astrblst.bin  frogflys.bin           pele_tw.bin         spacattk.bin   suprfoot.bin    yarsreturn.bin
+aquavent.bin     darkcvrn.bin  holemole.bin           saboteur.bin        starstrk.bin   swordfight.bin
 ```
