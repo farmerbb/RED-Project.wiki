@@ -9,7 +9,7 @@
 
 ### Game Compilations
 
-* Atari Vault (Steam)
+* [[Atari Vault]] ([Steam](https://store.steampowered.com/app/400020/Atari_Vault/))
 * [[Castlevania Anniversary Collection]] ([Steam](https://store.steampowered.com/app/1018010/Castlevania_Anniversary_Collection/))
 * [[Contra Anniversary Collection]] ([Steam](https://store.steampowered.com/app/1018020/Contra_Anniversary_Collection/))
 * [Disney Classic Games - Aladdin & Lion King](https://github.com/farmerbb/RED-Project/wiki/Disney-Classic-Games---Aladdin-%26-Lion-King) ([Steam](https://store.steampowered.com/app/1126190/Disney_Classic_Games_Aladdin_and_The_Lion_King/), [GOG](https://www.gog.com/game/disney_classic_games_aladdin_and_the_lion_king))
