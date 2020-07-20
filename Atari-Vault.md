@@ -24,7 +24,7 @@ canyonb.bin   doubdunk.bin  indy500.bin   ret2hh.bin    skydiver.bin       stars
 
 3. If you own the 50 Game Add-On Pack, then copy the following files as well:
 
-"5200" folder:
+* "5200" folder:
 ```
 asteroids.bin       final_legacy.bin    missile_command.bin        realsports_soccer.bin  xari_arena.bin
 bios.bin            microgammon.bin     realsports_baseball.bin    realsports_tennis.bin
@@ -32,7 +32,7 @@ centipede.bin       millipede.bin       realsports_basketball.bin  star_raiders.
 countermeasure.bin  miniature_golf.bin  realsports_football.bin    super_breakout.bin
 ```
 
-"vol3" folder:
+* "vol3" folder:
 ```
 adventureii.bin  armambsh.bin  frog_pond_8_27_82.bin  motorodeo_ntsc.bin  seabattle.bin  suprbase.bin    wizard.bin
 airaidrs.bin     astrblst.bin  frogflys.bin           pele_tw.bin         spacattk.bin   suprfoot.bin    yarsreturn.bin
