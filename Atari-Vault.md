@@ -2,6 +2,8 @@
 
 The Atari 2600 and Atari 5200 games, as well as the Atari 5200 BIOS, are contained in a folder on-disk, readily available to play in a third-party emulator.
 
+**NOTE:** The arcade games are not in an emulator-friendly format and thus are omitted from this guide.  The Atari 2600 game QuadRun is also omitted due to it not working properly with third-party Atari 2600 emulators.
+
 ## ROM Extraction Instructions
 
 1. Navigate to the "AtariVault_Data\StreamingAssets\FOCAL_Emulator" folder inside your Atari Vault install.
@@ -9,17 +11,15 @@ The Atari 2600 and Atari 5200 games, as well as the Atari 5200 BIOS, are contain
 2. Copy the following files elsewhere on your hard drive:
 
 ```
-advnture.bin  casino.bin    dsrtfalc.bin  mazecrz.bin   rs_baseb.bin       slotmach.bin  steplchs.bin  vidcube.bin
-airseabt.bin  centiped.bin  fatalrun.bin  milliped.bin  rs_footb.bin       slotrace.bin  stlrtrak.bin  vidpin.bin
-asteroid.bin  circatri.bin  flagcap.bin   min_golf.bin  rs_volly.bin       spacewar.bin  streetrc.bin  warl2600.bin
-backgamn.bin  codebrk.bin   football.bin  misscomm.bin  rsbasket.bin       sprbaseb.bin  stunt.bin     yar_rev.bin
-basketbl.bin  combat.bin    golf.bin      nightdrv.bin  rsboxing.bin       sprfootb.bin  subcmdr.bin
-basmath.bin   combat2.bin   grav2600.bin  ofthwall.bin  rssoccer.bin       sprntmas.bin  superbrk.bin
-black_j.bin   concentr.bin  hangman.bin   outlaw.bin    rstennis.bin       sq_earth.bin  surround.bin
-bowling.bin   cryscast.bin  haunthse.bin  pelesocr.bin  SaveMary_NTSC.bin  sq_fire.bin   temp2600.bin
-braingms.bin  demondim.bin  homerun.bin   quadrun.bin   secretq.bin        sq_water.bin  vid_olym.bin
-breakout.bin  dodge_em.bin  human_cb.bin  radarlok.bin  sentinel.bin       starraid.bin  vidcheck.bin
-canyonb.bin   doubdunk.bin  indy500.bin   ret2hh.bin    skydiver.bin       starship.bin  vidchess.bin
+3d_tic.bin    braingms.bin  concentr.bin  golf.bin      min_golf.bin  rs_footb.bin       skydiver.bin  sq_water.bin  surround.bin
+advnture.bin  breakout.bin  cryscast.bin  grav2600.bin  misscomm.bin  rs_volly.bin       slotmach.bin  starraid.bin  temp2600.bin
+airseabt.bin  canyonb.bin   demondim.bin  hangman.bin   nightdrv.bin  rsbasket.bin       slotrace.bin  starship.bin  vid_olym.bin
+asteroid.bin  casino.bin    dodge_em.bin  haunthse.bin  ofthwall.bin  rsboxing.bin       spacewar.bin  steplchs.bin  vidcheck.bin
+backgamn.bin  centiped.bin  doubdunk.bin  homerun.bin   outlaw.bin    rssoccer.bin       sprbaseb.bin  stlrtrak.bin  vidchess.bin
+basketbl.bin  circatri.bin  dsrtfalc.bin  human_cb.bin  pelesocr.bin  rstennis.bin       sprfootb.bin  streetrc.bin  vidcube.bin
+basmath.bin   codebrk.bin   fatalrun.bin  indy500.bin   radarlok.bin  SaveMary_NTSC.bin  sprntmas.bin  stunt.bin     vidpin.bin
+black_j.bin   combat.bin    flagcap.bin   mazecrz.bin   ret2hh.bin    secretq.bin        sq_earth.bin  subcmdr.bin   warl2600.bin
+bowling.bin   combat2.bin   football.bin  milliped.bin  rs_baseb.bin  sentinel.bin       sq_fire.bin   superbrk.bin  yar_rev.bin
 ```
 
 3. If you own the 50 Game Add-On Pack, then copy the following files as well:
