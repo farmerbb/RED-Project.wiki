@@ -16,7 +16,7 @@
 * [[Namco Museum Archives Volume 1 & 2|Namco Museum Archives]] (Steam - [Volume 1](https://store.steampowered.com/app/1250250/NAMCO_MUSEUM_ARCHIVES_Vol_1/), [Volume 2](https://store.steampowered.com/app/1254620/NAMCO_MUSEUM_ARCHIVES_Vol_2/))
 * [[Double Dragon Trilogy]] ([Steam](https://store.steampowered.com/app/314150/Double_Dragon_Trilogy/))
 * [[Raiden Legacy]] ([Steam](https://store.steampowered.com/app/407600/Raiden_Legacy__Steam_Edition/), [Google Play](https://play.google.com/store/apps/details?id=com.dotemu.raidenlegacy))
-* Irem Arcade Hits (Mac App Store)
+* [[Irem Arcade Hits]] ([Mac App Store](https://apps.apple.com/us/app/irem-arcade-hits/id448636438))
 * Neo Geo Classic Complete (Humble Bundle, Twitch Prime / GOG - partial)
 * Mega Man Legacy Collection (Steam)
 * Sega Classics (Palm OS)
