@@ -1,10 +1,12 @@
 **Atari Vault** and its add-on pack contain 150 classic Atari titles from the Atari 2600, Atari 5200, and the arcade.  The collection can be purchased on Steam [here](https://store.steampowered.com/app/400020/Atari_Vault/).
 
-The Atari 2600 and Atari 5200 games, as well as the Atari 5200 BIOS, are contained in a folder on-disk, readily available to play in a third-party emulator.
+The Atari 2600 and Atari 5200 games, as well as the Atari 5200 BIOS, are contained in a folder on-disk, readily available to play in a third-party emulator.  Most of the arcade games can also be converted to a format suitable for use with MAME 2003-Plus.
 
-**NOTE:** The arcade games are not in an emulator-friendly format and thus are omitted from this guide.  The Atari 2600 game QuadRun is also omitted due to it not working properly with third-party Atari 2600 emulators.
+**NOTE:** The Atari 2600 game QuadRun is also omitted due to it not working properly with third-party Atari 2600 emulators.
 
 ## ROM Extraction Instructions
+
+### Atari 2600 / 5200 Games
 
 1. Navigate to the "AtariVault_Data\StreamingAssets\FOCAL_Emulator" folder inside your Atari Vault install.
 
@@ -40,6 +42,34 @@ aquavent.bin     darkcvrn.bin  holemole.bin           saboteur.bin        starst
 ```
 
 **NOTE:** The files from the 50 Game Add-On Pack are present on-disk regardless of whether or not you actually own this DLC.  Please keep in mind that you may not legally have the right to use those files if you have not purchased the add-on pack.
+
+### Arcade Games
+
+These instructions are for a Debian-based Linux distro.  For Windows, follow these instructions using WSL.
+
+1. Open up a terminal window and navigate to the to the "AtariVault_Data/StreamingAssets/FOCAL_Emulator" folder.
+
+* For WSL, the easiest way to do this is to type `bash` into the address bar while having the folder open.
+
+2. Install the required dependencies by running:
+
+```
+sudo apt install nodejs zip wget
+```
+
+3. Download the avault2mame.js conversion script by running:
+
+```
+wget https://gist.githubusercontent.com/cxx/6d1d44ce4a6107ed80e0a6c8c5b887c4/raw/d3cae583024f44c06d69a55d867066084838c2f7/avault2mame.js
+```
+
+4. Run the script using:
+
+```
+node avault2mame.js .
+```
+
+5. Save the *.zip files that the script creates elsewhere on your hard drive.
 
 ## DAT File
 
