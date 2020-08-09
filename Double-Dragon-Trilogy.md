@@ -19,7 +19,8 @@ sudo apt install nodejs zip wget
 3. Download the dotemu2mame.js conversion script by running:
 
 ```
-wget https://gist.githubusercontent.com/cxx/81b9f45eb5b3cb87b4f3783ccdf8894f/raw/5b5e677d2d904071888fe7ea08a83c50ab9ba1cb/dotemu2mame.js```
+wget https://gist.githubusercontent.com/cxx/81b9f45eb5b3cb87b4f3783ccdf8894f/raw/5b5e677d2d904071888fe7ea08a83c50ab9ba1cb/dotemu2mame.js
+```
 
 4. Run the script using:
 
