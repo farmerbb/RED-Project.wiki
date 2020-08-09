@@ -2,7 +2,7 @@
 
 The Atari 2600 and Atari 5200 games, as well as the Atari 5200 BIOS, are contained in a folder on-disk, readily available to play in a third-party emulator.  Most of the arcade games can also be converted to a format suitable for use with MAME 2003-Plus.
 
-**NOTE:** The Atari 2600 game QuadRun is also omitted due to it not working properly with third-party Atari 2600 emulators.
+**NOTE:** The Atari 2600 game QuadRun is omitted due to it not working properly with third-party Atari 2600 emulators.
 
 ## ROM Extraction Instructions
 
@@ -69,8 +69,8 @@ wget https://gist.githubusercontent.com/cxx/6d1d44ce4a6107ed80e0a6c8c5b887c4/raw
 node avault2mame.js .
 ```
 
-5. The script will save the converted games as *.zip files inside the "AtariVault_Data/StreamingAssets/FOCAL_Emulator" folder.
+* The converted games are saved as *.zip files inside the "AtariVault_Data/StreamingAssets/FOCAL_Emulator" folder.
 
 ## DAT File
 
-[Download](https://raw.githubusercontent.com/farmerbb/RED-Project/master/DAT%20Files/Atari%20Vault.dat)
+[Download (Atari 2600 / 5200)](https://raw.githubusercontent.com/farmerbb/RED-Project/master/DAT%20Files/Atari%20Vault.dat)
