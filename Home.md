@@ -20,6 +20,9 @@
 * Sega Genesis Classics (Steam, Amazon - legacy)
 * SNK 40th Anniversary Collection (Steam)
 * The Disney Afternoon Collection (Steam)
+* Double Dragon Trilogy (Steam)
+* Raiden Legacy (Steam, Google Play)
+* Irem Arcade Hits (Mac App Store)
 
 ### Game ROMs Sold on Steam
 
@@ -29,6 +32,11 @@
 * Wonder Boy - The Dragon's Trap
 
 See also [this thread](https://steamcommunity.com/app/1118310/discussions/0/1643168364654032851/).
+
+### Game ROMs Sold on Google Play
+
+* R-Type / R-Type II
+* Neo Geo games
 
 ### Games Inside Other Games (yo dawg)
 
