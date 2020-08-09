@@ -14,15 +14,15 @@
 * [[Contra Anniversary Collection]] ([Steam](https://store.steampowered.com/app/1018020/Contra_Anniversary_Collection/))
 * [Disney Classic Games - Aladdin & Lion King](https://github.com/farmerbb/RED-Project/wiki/Disney-Classic-Games---Aladdin-%26-Lion-King) ([Steam](https://store.steampowered.com/app/1126190/Disney_Classic_Games_Aladdin_and_The_Lion_King/), [GOG](https://www.gog.com/game/disney_classic_games_aladdin_and_the_lion_king))
 * [[Namco Museum Archives Volume 1 & 2|Namco Museum Archives]] (Steam - [Volume 1](https://store.steampowered.com/app/1250250/NAMCO_MUSEUM_ARCHIVES_Vol_1/), [Volume 2](https://store.steampowered.com/app/1254620/NAMCO_MUSEUM_ARCHIVES_Vol_2/))
+* [[Double Dragon Trilogy]] ([Steam](https://store.steampowered.com/app/314150/Double_Dragon_Trilogy/))
+* Raiden Legacy (Steam, Google Play)
+* Irem Arcade Hits (Mac App Store)
 * Neo Geo Classic Complete (Humble Bundle, Twitch Prime / GOG - partial)
 * Mega Man Legacy Collection (Steam)
 * Sega Classics (Palm OS)
 * Sega Genesis Classics (Steam, Amazon - legacy)
 * SNK 40th Anniversary Collection (Steam)
 * The Disney Afternoon Collection (Steam)
-* Double Dragon Trilogy (Steam)
-* Raiden Legacy (Steam, Google Play)
-* Irem Arcade Hits (Mac App Store)
 
 ### Game ROMs Sold on Steam
 
