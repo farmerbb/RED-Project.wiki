@@ -49,7 +49,7 @@ These instructions are for a Debian-based Linux distro.  For Windows, follow the
 
 1. Open up a terminal window and navigate to the to the "AtariVault_Data/StreamingAssets/FOCAL_Emulator" folder.
 
-* For WSL, the easiest way to do this is to type `bash` into the address bar while having the folder open.
+* For WSL, the easiest way to do this is to open the folder in Windows explorer and type `bash` into the address bar.
 
 2. Install the required dependencies by running:
 
@@ -69,7 +69,7 @@ wget https://gist.githubusercontent.com/cxx/6d1d44ce4a6107ed80e0a6c8c5b887c4/raw
 node avault2mame.js .
 ```
 
-5. Save the *.zip files that the script creates elsewhere on your hard drive.
+5. The script will save the converted games as *.zip files inside the "AtariVault_Data/StreamingAssets/FOCAL_Emulator" folder.
 
 ## DAT File
 
