@@ -35,7 +35,23 @@ node dotemu2mame.js rfjet
 
 * The converted games are saved as *.zip files inside the "roms" folder.
 
-### Google Play Version
+### Android Version (Google Play)
+
+1. Copy the OBB file for Raiden Legacy to your computer; this can be done a few different ways:
+
+* If you have ADB installed on your computer, connect your device and run this command:
+
+```
+adb pull /sdcard/Android/obb/com.dotemu.raidenlegacy
+```
+
+* Or, use a file manager on your Android device to copy the OBB from the "Android/obb/com.dotemu.raidenlegacy" folder, then send it to your computer.
+
+2. Navigate to the "com.dotemu.raidenlegacy" folder, change the file extension on the OBB file from ".obb" to ".zip", then unzip the file.
+
+3. Navigate to the "roms" folder, then continue by following the Steam Version's instructions above.
+
+### Android Version (Humble Bundle)
 
 1. Copy the APK file for Raiden Legacy to your computer; this can be done a few different ways:
 
@@ -47,7 +63,7 @@ adb pull `adb shell pm path com.dotemu.raidenlegacy | sed "s/package://g"`
 
 * Or, use a file manager on your Android device to copy the APK, then send it to your computer.
 
-2. Change the file extension from ".apk" to ".zip", then unzip the file.
+2. Change the file extension on the APK file from ".apk" to ".zip", then unzip the file.
 
 3. Navigate to the "res/raw" folder and unzip the "raidenlegacy.zip" file.
 
