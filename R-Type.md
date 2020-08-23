@@ -1,4 +1,4 @@
-**R-Type** is an emulated Android port of the classic arcade game by Irem, which can be extracted and run inside MAME. It can be purchased on Google Play [here](https://play.google.com/store/apps/details?id=com.dotemu.rtype) or Amazon Appstore [here](https://www.amazon.com/DotEmu-R-Type/dp/B005NA3B8U/).
+**R-Type** is an emulated Android port of the classic arcade game by Irem, which can be extracted and run inside FinalBurn Neo or MAME. It can be purchased on Google Play [here](https://play.google.com/store/apps/details?id=com.dotemu.rtype) or Amazon Appstore [here](https://www.amazon.com/DotEmu-R-Type/dp/B005NA3B8U/).
 
 ## ROM Extraction Instructions
 
