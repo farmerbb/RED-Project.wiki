@@ -1,4 +1,4 @@
-**R-Type** is an emulated port of the classic arcade game by Irem, which can be extracted and run inside MAME. It can be purchased on Google Play [here](https://play.google.com/store/apps/details?id=com.dotemu.rtype).
+**R-Type** is an emulated Android port of the classic arcade game by Irem, which can be extracted and run inside MAME. It can be purchased on Google Play [here](https://play.google.com/store/apps/details?id=com.dotemu.rtype) or Amazon Appstore [here](https://www.amazon.com/DotEmu-R-Type/dp/B005NA3B8U/).
 
 ## ROM Extraction Instructions
 
@@ -16,9 +16,9 @@ adb pull `adb shell pm path com.dotemu.rtype | sed "s/package://g"`
 
 2. Change the file extension on the APK file from ".apk" to ".zip", then unzip the file.
 
-3. Navigate to the "res/raw" folder and unzip the "rtype.zip" file.
+3. Navigate to the "res/raw" folder and unzip either the "main.zip" file (Google Play version) or "rtype.zip" file (Amazon Appstore version).
 
-4. Open up a terminal window in the directory that the "rtype.zip" file was extracted to.
+4. Open up a terminal window in the directory that the "main.zip" or "rtype.zip" file was extracted to.
 
 * For WSL, the easiest way to do this is to open the folder in Windows explorer and type `bash` into the address bar.
 
