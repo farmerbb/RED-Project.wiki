@@ -40,4 +40,4 @@ wget https://gist.githubusercontent.com/cxx/81b9f45eb5b3cb87b4f3783ccdf8894f/raw
 node dotemu2mame.js .
 ```
 
-* The converted games are saved as *.zip files inside the terminal's current directory.
+* The converted games are saved as *.zip files inside your terminal's current directory.
