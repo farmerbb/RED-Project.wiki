@@ -35,7 +35,8 @@ See also [this thread](https://steamcommunity.com/app/1118310/discussions/0/1643
 
 ### Game ROMs Sold on Google Play
 
-* R-Type / R-Type II
+* [[R-Type]] ([Google Play](https://play.google.com/store/apps/details?id=com.dotemu.rtype), [Amazon Appstore](https://www.amazon.com/DotEmu-R-Type/dp/B005NA3B8U/))
+* R-Type II
 * Neo Geo games
 
 ### Games Inside Other Games (yo dawg)
