@@ -14,7 +14,7 @@ This collection contains two separate, mostly overlapping, sets of ROMs.  One se
 
 1. Download [PscdPack](https://github.com/GMMan/PscdPack/releases/download/v1.0r3/PscdPack.exe) and open the application.
 
-2. For each `.pak` file inside the "data" directory of your Sega Genesis Classics, install, do the following:
+2. For each `.pak` file inside the "data" directory of your Sega Genesis Classics install, do the following:
 
 * Press the "New/Open" button and select the `.pak` file you want to extract.
 
