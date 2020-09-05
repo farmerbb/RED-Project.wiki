@@ -8,7 +8,7 @@ This collection contains two separate, mostly overlapping, sets of ROMs.  One se
 
 1. Copy the "uncompressed ROMs" folder inside your Sega Genesis Classics install to a location elsewhere on your hard drive.
 
-2. _(Optional)_ Change the file extension of all files ending with `.68K` and `.SGD` to end with `.bin` instead.
+2. _(optional)_ Change the file extension of all files ending with `.68K` and `.SGD` to end with `.bin` instead.
 
 ### Set 2 (PAK Files)
 
@@ -20,7 +20,7 @@ This collection contains two separate, mostly overlapping, sets of ROMs.  One se
 
 * Press the "Extract ROM" button and save the ROM in a directory of your choosing.
 
-*NOTE:* In order to save time, you may wish to extract only the ROM variants that are exclusive to Set 2.  See the "ROMs Exclusive to Set 2" section below.
+**NOTE:** In order to save time, you may wish to extract only the ROM variants that are exclusive to Set 2.  See the "ROMs Exclusive to Set 2" section below.
 
 ## Additional Information
 
