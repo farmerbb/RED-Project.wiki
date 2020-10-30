@@ -44,7 +44,7 @@ See also [this thread](https://steamcommunity.com/app/1118310/discussions/0/1643
 * Animal Crossing (GameCube)
 * Metroid Prime (GameCube)
 * Sonic Adventure DX (GameCube)
-* Super Smash Bros. Brawl (Wii)
+* [[Super Smash Bros. Brawl]] (Wii)
 * The Bard's Tale (Steam)
 
 ### Commercial Games in the Public Domain
