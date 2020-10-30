@@ -1,4 +1,4 @@
-**Super Smash Bros. Brawl** for the Wii contains 12 classic Nintendo titles from the NES, SNES and N64 as part of its unlockable Masterpieces collection.  In-game, these Masterpiece can only be played for a very limited amount of time.  However, the ROMs for these games are intact on the disc and can be extracted and played using standard emulators, with no time limit.
+**Super Smash Bros. Brawl** for the Wii contains 12 classic Nintendo titles from the NES, SNES and N64 as part of its unlockable Masterpieces collection.  In-game, these Masterpieces can only be played for a very limited amount of time.  However, the ROMs for these games are intact on the disc and can be extracted and played using standard emulators, with no time limit.
 
 ## ROM Extraction Instructions
 
@@ -48,16 +48,25 @@ For each of the opened files, perform the following steps:
 
 ### SNES ROMs
 
-TODO - requires Python scripts from https://github.com/Plombo/vcromclaim
+These instructions are for a Debian-based Linux distro. For Windows, follow these instructions using WSL.
 
-* `P-HBFE/files/content5/JAAE.rom`
-* `P-HBFE/files/content5/JAAE.pcm`
+1. Open up a terminal window and navigate to the directory that you extracted the SSBB game files to.
 
-* `P-HBGE/files/content5/JACE.rom`
-* `P-HBGE/files/content5/JACE.pcm`
+* For WSL, the easiest way to do this is to open the folder in Windows explorer and type bash into the address bar.
 
-* `P-HBIE/files/content5/JAVE.rom`
-* `P-HBIE/files/content5/JAVE.pcm`
+2. Ensure that the required dependencies are installed by running:
+
+`sudo apt install python2 git`
+
+3. Download the vcromclaim scripts by running:
+
+`git clone https://github.com/Plombo/vcromclaim`
+
+4. Run the following three commands in order to extract the ROMs:
+
+`python2 vcromclaim/snesrestore.py P-HBFE/files/content5/JAAE.rom P-HBFE/files/content5/JAAE.pcm Super\ Mario\ World.sfc`
+`python2 vcromclaim/snesrestore.py P-HBGE/files/content5/JACE.rom P-HBGE/files/content5/JACE.pcm F-Zero.sfc`
+`python2 vcromclaim/snesrestore.py P-HBIE/files/content5/JAVE.rom P-HBIE/files/content5/JAVE.pcm Super\ Metroid.sfc`
 
 ### N64 ROMs
 
