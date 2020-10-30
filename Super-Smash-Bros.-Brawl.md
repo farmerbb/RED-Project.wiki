@@ -65,7 +65,9 @@ These instructions are for a Debian-based Linux distro. For Windows, follow thes
 4. Run the following three commands in order to extract the ROMs:
 
 `python2 vcromclaim/snesrestore.py P-HBFE/files/content5/JAAE.rom P-HBFE/files/content5/JAAE.pcm Super\ Mario\ World.sfc`
+
 `python2 vcromclaim/snesrestore.py P-HBGE/files/content5/JACE.rom P-HBGE/files/content5/JACE.pcm F-Zero.sfc`
+
 `python2 vcromclaim/snesrestore.py P-HBIE/files/content5/JAVE.rom P-HBIE/files/content5/JAVE.pcm Super\ Metroid.sfc`
 
 ### N64 ROMs
