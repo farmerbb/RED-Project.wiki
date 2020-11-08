@@ -1,4 +1,4 @@
-The '''Contra Anniversary Collection''' contains several different Contra titles for the Game Boy, NES, SNES and Sega Genesis, as well as various bonus content.  The collection can be purchased on Steam [here](https://store.steampowered.com/app/1018020/Contra_Anniversary_Collection/).
+The **Contra Anniversary Collection** contains several different Contra titles for the Game Boy, NES, SNES and Sega Genesis, as well as various bonus content.  The collection can be purchased on Steam [here](https://store.steampowered.com/app/1018020/Contra_Anniversary_Collection/).
 
 All of the console games included in this collection can be extracted.  The arcade version of Contra is not extracted using these instructions, however, the files are contained inside the game.exe and could, theoretically, be extracted using a hex editor.
 
@@ -25,6 +25,6 @@ Linux:
 
 5. When finished, the ROMs will be located inside of the "alldata.psb.m_extracted\system\roms" folder.
 
-== DAT File ==
+## DAT File
 
 [Download](https://raw.githubusercontent.com/farmerbb/RED-Project/master/DAT%20Files/Contra%20Anniversary%20Collection.dat)
