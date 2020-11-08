@@ -1,6 +1,6 @@
 The '''Contra Anniversary Collection''' contains several different Contra titles for the Game Boy, NES, SNES and Sega Genesis, as well as various bonus content.  The collection can be purchased on Steam [https://store.steampowered.com/app/1018020/Contra_Anniversary_Collection/ here].
 
-All of the console games included in this collection can be extracted.  (The arcade versions of Contra, included on this compilation, are not extractable using these instructions.)
+All of the console games included in this collection can be extracted.  The arcade version of Contra is not extracted using these instructions, however, the files are contained inside the game.exe and could, theoretically, be extracted using a hex editor.
 
 == ROM Extraction Instructions ==
 
@@ -22,72 +22,6 @@ Linux:
 
 5. When finished, the ROMs will be located inside of the "alldata.psb.m_extracted\system\roms" folder.
 
-== ROM List ==
-{|
-|'''Name'''
-|'''System'''
-|'''Verification'''
-|-
-|Operation C
-|Game Boy	
-|''none''
-|-
-|Operation C (European Version)
-|Game Boy
-|''none''
-|-
-|Operation C (Japanese Version)
-|Game Boy	
-|''none''
-|-
-|Contra
-|NES	
-|''none''
-|-
-|Contra (Japanese Version)
-|NES	
-|''none''
-|-
-|Super C
-|NES	
-|''none''
-|-
-|Super C (European Version)
-|NES	
-|''none''
-|-
-|Super Contra (J)
-|NES
-|GoodTools
-|-
-|Contra - Hard Corps (Anniversary Collection)
-|Sega Genesis	
-|''none''
-|-
-|Contra - Hard Corps (European Version - Hacked)
-|Sega Genesis	
-|''none''
-|-
-|Contra - Hard Corps (European Version)
-|Sega Genesis	
-|''none''
-|-
-|Contra - Hard Corps (Japanese Version)
-|Sega Genesis	
-|''none''
-|-
-|Contra III - The Alien Wars
-|SNES	
-|''none''
-|-
-|Contra III - The Alien Wars (European Version)
-|SNES	
-|''none''
-|-
-|Contra III - The Alien Wars (Japanese Version)
-|SNES	
-|''none''
-|-
-|}
+== DAT File ==
 
-'''NOTE:''' The arcade version of Contra is not extracted using these instructions.  However, the files are contained inside the game.exe and could, theoretically, be extracted using a hex editor.
+[Download](https://raw.githubusercontent.com/farmerbb/RED-Project/master/DAT%20Files/Contra%20Anniversary%20Collection.dat)
