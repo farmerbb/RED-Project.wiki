@@ -39,7 +39,7 @@ chmod +x ./arcade1up-extract.sh
 ./arcade1up-extract.sh <path-to-firmware-img>
 ```
 
-(where `<path-to-firmware-img>` is the path to the .img file, usually located in the "Updater" folder where you extracted the firmware update zip file.
+(where `<path-to-firmware-img>` is the path to the .img file, usually located in the "Updater" folder where you extracted the firmware update zip file.)
 
 The extracted ROMs will be available in the same directory that you ran the script in.
 
@@ -53,4 +53,21 @@ The extracted ROMs will be available in the same directory that you ran the scri
 
 ## List of Extractable Games
 
-TODO
+### Arcade
+
+* Dig Dug
+* Dig Dug II
+* Galaxian
+* Mappy
+* Ms. Pac Man
+* Pac & Pal
+* Pac-Land
+* Pac-Man
+* Pac-Man Plus
+* Pac-Mania
+* Super Pac-Man
+* Super Xevious (see note below)
+* Xevious (see note below)
+
+### NES
+
