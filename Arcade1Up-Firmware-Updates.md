@@ -105,3 +105,5 @@ chmod +x ./generate-timing-rom.sh
 ```
 
 6. Copy this timing ROM into the `xevious` and `sxevious` folders, overwriting the existing file.
+
+7. Finally, zip up each file in the `xevious` and `sxevious` folders into new zip files named `xevious.zip` and `sxevious.zip`.
