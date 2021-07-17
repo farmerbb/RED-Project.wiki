@@ -99,5 +99,9 @@ Xevious and Super Xevious require files from two different variants to be combin
 5. Generate a timing ROM by running:
 
 ```
-TODO
+wget https://raw.githubusercontent.com/farmerbb/RED-Project/master/ROM%20Extraction/generate-timing-rom.sh
+chmod +x ./generate-timing-rom.sh
+./generate-timing-rom.sh xvi-1.5n
 ```
+
+6. Copy this timing ROM into the `xevious` and `sxevious` folders, overwriting the existing file.
