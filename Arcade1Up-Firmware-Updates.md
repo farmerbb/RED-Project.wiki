@@ -1,0 +1,56 @@
+**[Arcade1Up](https://arcade1up.com/)** manufactures modern versions of classic arcade game cabinets.  The company also posts [firmware updates](https://arcade1up.com/pages/software-updates) for some of their cabinets on their website.  Because of this, games for these cabinets can be extracted, indirectly, from their corresponding firmware updates.
+
+Various Namco arcade games can be extracted from these firmware updates, as well as the Mega Man NES games.  The Outrun firmware update cannot be extracted at this time.
+
+## ROM Extraction Instructions
+
+These instructions are for a Debian-based Linux distro.  For Windows, follow these instructions using WSL.
+
+1. Install any prerequisites required to run the extraction scripts:
+
+```
+sudo apt update
+sudo apt install wget zip libguestfs-tools
+```
+
+2. If extracting the "SKU 8255 - Ms. Pac-Man™ Head-to-Head Firmware Update", you will also need to compile and install the `awimage` program.
+
+```
+sudo apt install build-essential git
+git clone https://github.com/Ithamar/awutils.git
+cd awutils
+make awimage
+```
+
+3. Download the firmware update for your corresponding Arcade1Up unit from the [Software Updates](https://arcade1up.com/pages/software-updates) page, and extract the zip file.
+
+4. Download the Arcade1Up firmware extraction script:
+
+```
+wget https://raw.githubusercontent.com/farmerbb/RED-Project/master/ROM%20Extraction/arcade1up-extract.sh
+chmod +x ./arcade1up-extract.sh
+```
+
+5. If `awimage` is required, move the compiled `awimage` program from step 2 into the directory where the extraction script is located.
+
+6. Run the extraction script:
+
+```
+./arcade1up-extract.sh <path-to-firmware-img>
+```
+
+(where `<path-to-firmware-img>` is the path to the .img file, usually located in the "Updater" folder where you extracted the firmware update zip file.
+
+The extracted ROMs will be available in the same directory that you ran the script in.
+
+## Notes
+
+* Certain games have multiple variants available across different firmware updates.  These will be noted in the output of the script.  Note that any existing files will be overwritten across multiple runs of the script, even if a different firmware image is extracted.
+
+* The version of Pac-Man Plus used by Arcade1Up is decrypted; MAME usually requires an encrypted ROM to run this particular game.  However, if the ROM is renamed to `pacman.zip`, then it will be run with MAME's Pac-Man driver instead, allowing it to run successfully.  The script outputs the ROM with the name `pacman.plus.zip` instead of the usual `pacplus.zip`.
+
+* Not all games can be extracted in a playable state at this time.  If you wish to extract these unplayable games anyway, run the script with the `-a` parameter at the end.
+
+## List of Extractable Games
+
+TODO
