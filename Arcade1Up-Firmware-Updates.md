@@ -1,6 +1,6 @@
 **[Arcade1Up](https://arcade1up.com/)** manufactures modern versions of classic arcade game cabinets.  The company also posts [firmware updates](https://arcade1up.com/pages/software-updates) for some of their cabinets on their website.  Because of this, games for these cabinets can be extracted, indirectly, from their corresponding firmware updates.
 
-Various Namco arcade games can be extracted from these firmware updates, as well as the Mega Man NES games.  The Outrun firmware update cannot be extracted at this time.
+Various Namco arcade games can be extracted from these firmware updates, as well as the Mega Man NES games.  The arcade games can be run using the latest version of MAME (with the exception of Dig Dug, which requires MAME 2003-Plus).  The Outrun firmware update cannot be extracted at this time.
 
 ## ROM Extraction Instructions
 
