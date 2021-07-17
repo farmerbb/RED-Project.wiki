@@ -53,21 +53,51 @@ The extracted ROMs will be available in the same directory that you ran the scri
 
 ## List of Extractable Games
 
+### NES
+
+* Mega Man
+* Mega Man 2
+* Mega Man 3
+* Mega Man 4
+* Mega Man 5
+* Mega Man 6
+
 ### Arcade
 
 * Dig Dug
 * Dig Dug II
 * Galaxian
-* Mappy
+* Mappy (two variants)
 * Ms. Pac Man
 * Pac & Pal
-* Pac-Land
+* Pac-Land (two variants)
 * Pac-Man
 * Pac-Man Plus
-* Pac-Mania
+* Pac-Mania (two variants)
 * Super Pac-Man
 * Super Xevious (see note below)
 * Xevious (see note below)
 
-### NES
+### Note about Xevious / Super Xevious
 
+Xevious and Super Xevious require files from two different variants to be combined, as well as a timing ROM generated, in order for the FinalBurn Neo emulator to accept the ROM.  In order to produce working versions of these games:
+
+1. Extract the firmware image containing variant 1 of the Xevious games, using:
+
+```
+./arcade1up-extract.sh <path-to-firmware-img> -a
+```
+
+(Note the `-a` parameter at the end)
+
+2. Open up `xevious.zip` and `sxevious.zip`, and extract all files starting with `xvi_` into a separate `xevious` and `sxevious` folder.
+
+3. Extract the firmware image containing variant 2 of the Xevious games, using the above command.
+
+4. Open up the new `xevious.zip` and `sxevious.zip` files, and extract *only* files starting with `xvi-` into the `xevious` and `sxevious` folders.
+
+5. Generate a timing ROM by running:
+
+```
+TODO
+```
