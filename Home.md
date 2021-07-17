@@ -18,6 +18,7 @@
 * [[Raiden Legacy]] ([Steam](https://store.steampowered.com/app/407600/Raiden_Legacy__Steam_Edition/), [Google Play](https://play.google.com/store/apps/details?id=com.dotemu.raidenlegacy), [Amazon Appstore](https://www.amazon.com/DotEmu-Raiden-Legacy/dp/B00ANJ7O6G/))
 * [[Irem Arcade Hits]] ([Mac App Store](https://apps.apple.com/us/app/irem-arcade-hits/id448636438), [Game Fools](https://www.gamefools.com/pc-games/irem-arcade-hits.html))
 * [Sega Mega Drive & Genesis Classics](https://github.com/farmerbb/RED-Project/wiki/Sega-Mega-Drive-&-Genesis-Classics) ([Steam](https://store.steampowered.com/bundle/13945/SEGA_Mega_Drive_and_Genesis_Classics/))
+<!--
 * Neo Geo Classic Complete (Humble Bundle, Twitch Prime / GOG - partial)
 * Mega Man Legacy Collection (Steam)
 * Sega Classics (Palm OS)
@@ -32,19 +33,25 @@
 * Wonder Boy - The Dragon's Trap
 
 See also [this thread](https://steamcommunity.com/app/1118310/discussions/0/1643168364654032851/).
+-->
 
 ### Game ROMs Sold on Google Play
 
 * [[R-Type]] ([Google Play](https://play.google.com/store/apps/details?id=com.dotemu.rtype), [Amazon Appstore](https://www.amazon.com/DotEmu-R-Type/dp/B005NA3B8U/))
 * [[R-Type II]] ([Google Play](https://play.google.com/store/apps/details?id=com.dotemu.rtype2), [Amazon Appstore](https://www.amazon.com/DotEmu-R-TYPE-II/dp/B00I9GS27K/))
+<!--
 * Neo Geo games
+-->
 
 ### Games Inside Other Games (yo dawg)
 
+<!--
 * Animal Crossing (GameCube)
 * Metroid Prime (GameCube)
 * Sonic Adventure DX (GameCube)
+-->
 * [[Super Smash Bros. Brawl]] (Wii)
+<!--
 * The Bard's Tale (Steam)
 
 ### Commercial Games in the Public Domain
@@ -65,3 +72,4 @@ See also [this thread](https://steamcommunity.com/app/1118310/discussions/0/1643
 
 * Hidden Palace
 * Sonic Retro
+-->
