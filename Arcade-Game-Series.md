@@ -21,7 +21,7 @@ chmod +x ./namco-ags-extract.sh
 3. Run the extraction script:
 
 ```
-./arcade1up-extract.sh <path-to-dll-file>
+./namco-ags-extract.sh <path-to-dll-file>
 ```
 
 (where `<path-to-dll-file>` is the path to either `Release_0.dll`, `Release_1.dll`, or `Release_3.dll`, which can be found in the "Plugins" folder inside each Arcade Game Series data folder in your Steam installation.
