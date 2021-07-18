@@ -35,7 +35,7 @@
 See also [this thread](https://steamcommunity.com/app/1118310/discussions/0/1643168364654032851/).
 -->
 
-### Game ROMs Sold on Google Play
+### Standalone Games
 
 * [[R-Type]] ([Google Play](https://play.google.com/store/apps/details?id=com.dotemu.rtype), [Amazon Appstore](https://www.amazon.com/DotEmu-R-Type/dp/B005NA3B8U/))
 * [[R-Type II]] ([Google Play](https://play.google.com/store/apps/details?id=com.dotemu.rtype2), [Amazon Appstore](https://www.amazon.com/DotEmu-R-TYPE-II/dp/B00I9GS27K/))
@@ -43,7 +43,7 @@ See also [this thread](https://steamcommunity.com/app/1118310/discussions/0/1643
 * Neo Geo games
 -->
 
-### Games Inside Other Games (yo dawg)
+### Other Sources
 
 <!--
 * Animal Crossing (GameCube)
@@ -51,6 +51,7 @@ See also [this thread](https://steamcommunity.com/app/1118310/discussions/0/1643
 * Sonic Adventure DX (GameCube)
 -->
 * [[Super Smash Bros. Brawl]] (Wii)
+* [[Arcade1Up Firmware Updates]]
 <!--
 * The Bard's Tale (Steam)
 
