@@ -1,4 +1,4 @@
-## Sections (WIP)
+## Sections
 
 **Please note that everything is a work-in-progress.**<br>**Items that do not already have widely-known documentation are being prioritized first.**
 
@@ -18,6 +18,7 @@
 * [[Raiden Legacy]] ([Steam](https://store.steampowered.com/app/407600/Raiden_Legacy__Steam_Edition/), [Google Play](https://play.google.com/store/apps/details?id=com.dotemu.raidenlegacy), [Amazon Appstore](https://www.amazon.com/DotEmu-Raiden-Legacy/dp/B00ANJ7O6G/))
 * [[Irem Arcade Hits]] ([Mac App Store](https://apps.apple.com/us/app/irem-arcade-hits/id448636438), [Game Fools](https://www.gamefools.com/pc-games/irem-arcade-hits.html))
 * [Sega Mega Drive & Genesis Classics](https://github.com/farmerbb/RED-Project/wiki/Sega-Mega-Drive-&-Genesis-Classics) ([Steam](https://store.steampowered.com/bundle/13945/SEGA_Mega_Drive_and_Genesis_Classics/))
+* [[Arcade Game Series]] 3-in-1 Pack ([Steam](https://store.steampowered.com/sub/90320/))
 <!--
 * Neo Geo Classic Complete (Humble Bundle, Twitch Prime / GOG - partial)
 * Mega Man Legacy Collection (Steam)
