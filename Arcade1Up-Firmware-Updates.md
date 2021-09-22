@@ -1,6 +1,6 @@
 **[Arcade1Up](https://arcade1up.com/)** manufactures modern versions of classic arcade game cabinets.  The company also posts [firmware updates](https://arcade1up.com/pages/software-updates) for some of their cabinets on their website.  Because of this, games for these cabinets can be extracted, indirectly, from their corresponding firmware updates.
 
-Various Namco arcade games can be extracted from these firmware updates, as well as the Mega Man NES games.  The arcade games can be run using the latest version of MAME (with the exception of Dig Dug, which requires MAME 2003-Plus).  The Outrun firmware update cannot be extracted at this time.
+Various Namco arcade games can be extracted from these firmware updates, as well as the Mega Man NES games and Android APK files for the pinball machines.  The arcade games can be run using the latest version of MAME (with the exception of Dig Dug, which requires MAME 2003-Plus).  The Outrun firmware update cannot be extracted at this time.
 
 ## ROM Extraction Instructions
 
@@ -10,10 +10,10 @@ These instructions are for a Debian-based Linux distro.  For Windows, follow the
 
 ```
 sudo apt update
-sudo apt install wget zip libguestfs-tools
+sudo apt install wget zip libguestfs-tools simg2img
 ```
 
-2. If extracting the "SKU 8255 - Ms. Pac-Man™ Head-to-Head Firmware Update", you will also need to compile and install the `awimage` program.
+2. If extracting any of the pinball firmware images, or the "SKU 8255 - Ms. Pac-Man™ Head-to-Head Firmware Update", you will also need to compile and install the `awimage` program.
 
 ```
 sudo apt install build-essential git
@@ -24,7 +24,7 @@ make awimage
 
 3. Download the firmware update for your corresponding Arcade1Up unit from the [Software Updates](https://arcade1up.com/pages/software-updates) page, and extract the zip file.
 
-4. Download the Arcade1Up firmware extraction script:
+4. Download the Arcade1Up firmware extraction script (replace `arcade1up-extract` with `arcade1up-pinball-extract` if extracting a pinball firmware image):
 
 ```
 wget https://raw.githubusercontent.com/farmerbb/RED-Project/master/ROM%20Extraction/arcade1up-extract.sh
@@ -33,7 +33,7 @@ chmod +x ./arcade1up-extract.sh
 
 5. If `awimage` is required, move the compiled `awimage` program from step 2 into the directory where the extraction script is located.
 
-6. Run the extraction script:
+6. Run the extraction script (replace `arcade1up-extract` with `arcade1up-pinball-extract` if extracting a pinball firmware image):
 
 ```
 ./arcade1up-extract.sh <path-to-firmware-img>
@@ -41,7 +41,7 @@ chmod +x ./arcade1up-extract.sh
 
 (where `<path-to-firmware-img>` is the path to the .img file, usually located in the "Updater" folder where you extracted the firmware update zip file.)
 
-The extracted ROMs will be available in the same directory that you ran the script in.
+The extracted games will be available in the same directory that you ran the script in.
 
 ## Notes
 
@@ -77,6 +77,12 @@ The extracted ROMs will be available in the same directory that you ran the scri
 * Super Pac-Man
 * Super Xevious (see note below)
 * Xevious (see note below)
+
+### Android
+
+* Marvel Pinball
+* Star Wars Pinball
+* Williams Pinball
 
 ### Note about Xevious / Super Xevious
 
