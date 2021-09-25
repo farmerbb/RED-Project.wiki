@@ -63,8 +63,8 @@ wget https://github.com/farmerbb/RED-Project/releases/download/tools/irem-conver
 5. Run the Windows-to-Mac script with:
 
 ```
-chmod +x irem-convert-windows-to-mac.sh
-./irem-convert-windows-to-mac.sh
+chmod +x irem-convert-win-to-mac.sh
+./irem-convert-win-to-mac.sh
 ```
 
 6. Finally, run the dotemu2mame.js script with:
