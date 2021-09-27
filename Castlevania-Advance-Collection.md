@@ -30,8 +30,6 @@ Linux:
 
 5. When finished, the ROMs will be located inside of the "alldata.psb.m_extracted\system\roms" folder.
 
-<!--
 ## DAT File
 
-[Download](https://raw.githubusercontent.com/farmerbb/RED-Project/master/DAT%20Files/Castlevania%20Anniversary%20Collection.dat)
--->
+[Download](https://raw.githubusercontent.com/farmerbb/RED-Project/master/DAT%20Files/Castlevania%20Advance%20Collection.dat)
