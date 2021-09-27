@@ -11,8 +11,9 @@
 
 * [[Atari Vault]] ([Steam](https://store.steampowered.com/app/400020/Atari_Vault/))
 * [[Castlevania Anniversary Collection]] ([Steam](https://store.steampowered.com/app/1018010/Castlevania_Anniversary_Collection/))
+* [[Castlevania Advance Collection]] ([Steam](https://store.steampowered.com/app/1552550/Castlevania_Advance_Collection/))
 * [[Contra Anniversary Collection]] ([Steam](https://store.steampowered.com/app/1018020/Contra_Anniversary_Collection/))
-* [Disney Classic Games - Aladdin & Lion King](https://github.com/farmerbb/RED-Project/wiki/Disney-Classic-Games---Aladdin-%26-Lion-King) ([Steam](https://store.steampowered.com/app/1126190/Disney_Classic_Games_Aladdin_and_The_Lion_King/), [GOG](https://www.gog.com/game/disney_classic_games_aladdin_and_the_lion_king))
+* [Disney Classic Games - Aladdin & Lion King](https://github.com/farmerbb/RED-Project/wiki/Disney-Classic-Games:-Aladdin-and-The-Lion-King) ([Steam](https://store.steampowered.com/app/1126190/Disney_Classic_Games_Aladdin_and_The_Lion_King/), [GOG](https://www.gog.com/game/disney_classic_games_aladdin_and_the_lion_king))
 * [[Namco Museum Archives Volume 1 & 2|Namco Museum Archives]] (Steam - [Volume 1](https://store.steampowered.com/app/1250250/NAMCO_MUSEUM_ARCHIVES_Vol_1/), [Volume 2](https://store.steampowered.com/app/1254620/NAMCO_MUSEUM_ARCHIVES_Vol_2/))
 * [[Double Dragon Trilogy]] ([Steam](https://store.steampowered.com/app/314150/Double_Dragon_Trilogy/))
 * [[Raiden Legacy]] ([Steam](https://store.steampowered.com/app/407600/Raiden_Legacy__Steam_Edition/), [Google Play](https://play.google.com/store/apps/details?id=com.dotemu.raidenlegacy), [Amazon Appstore](https://www.amazon.com/DotEmu-Raiden-Legacy/dp/B00ANJ7O6G/))
