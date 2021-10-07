@@ -7,3 +7,7 @@ The ROMs in this collection are contained in a folder on-disk, readily available
 1. Navigate to the "Data\game\SNK\NGPC" folder inside your Neo Geo Pocket Color Selection Vol. 1 and/or SNK vs. Capcom: The Match of the Millenium install.
 
 2. Copy the contents of this folder elsewhere on your hard drive.
+
+## DAT File
+
+[Download](https://raw.githubusercontent.com/farmerbb/RED-Project/master/DAT%20Files/Neo%20Geo%20Pocket%20Color%20Selection%20Vol.%201.dat)
