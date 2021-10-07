@@ -34,7 +34,7 @@ Linux:
 
 The Game Boy Advance ROMs that are extracted from this collection have their audio data removed.  This is due to the enhanced audio added as part of this collection, implemented as WMA files instead of emulated audio.
 
-[DeadSkullzJr from ROMHacking.net](https://www.romhacking.net/forum/index.php?topic=33506.0) has provided a set of UPS patches that, when applied to the extracted GBA ROMs, restores the audio found in the original GBA versions of the game.
+[DeadSkullzJr from ROMHacking.net](https://www.romhacking.net/forum/index.php?topic=33506.0) has provided a set of UPS patches that, when applied to the extracted GBA ROMs, restores the audio data found in the original GBA versions.
 
 To apply the patches:
 
