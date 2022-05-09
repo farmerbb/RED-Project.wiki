@@ -29,4 +29,5 @@ _**NOTE: These steps are currently Windows-only**_
 ## DAT File
 
 [Download (US)](https://raw.githubusercontent.com/farmerbb/RED-Project/master/DAT%20Files/Sega%20Genesis%20Mini.dat)
+
 [Download (JP)](https://raw.githubusercontent.com/farmerbb/RED-Project/master/DAT%20Files/Sega%20Mega%20Drive%20Mini%20(JP).dat)
