@@ -1,4 +1,4 @@
-The Street Fighter 30th Anniversary Collection contains various Street Fighter games release through the years. The collection can be purchased on Steam [here](https://store.steampowered.com/app/586200/Street_Fighter_30th_Anniversary_Collection/).
+The Street Fighter 30th Anniversary Collection contains various arcade versions of Street Fighter games release through the years. The collection can be purchased on Steam [here](https://store.steampowered.com/app/586200/Street_Fighter_30th_Anniversary_Collection/).
 
 Please note that all games in the collection can currently be extracted EXCEPT for the CPS2 games (Alpha, Alpha 2, and Alpha 3).
 
