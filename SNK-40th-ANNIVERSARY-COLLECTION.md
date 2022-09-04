@@ -4,10 +4,10 @@ This tool does not seem to extract TNK III, Bermuda Triangle, Psycho Soldier, Wo
 
 ## ROM Extraction Instructions
 
-1. Download the sf30ac-extractor-mame scripts from https://github.com/ValadAmoleo/sf30ac-extractor
+1. Download the game-extraction-toolbox scripts from here https://github.com/shawngmc/game-extraction-toolbox
 
-2. Place the scripts in the installation folder of the collection.
+2. Run the toolbox.py script like so:
 
-3. Run the Convert.py script
+`python toolbox.py tasks extract --srcdir "your game directory here" --destdir "your output folder here" --task snk40`
 
-4. All the extractable ROMs will be in a folder named "roms" in the collections installation folder
+Relpace the srcdir parameter with the location that your collection is installed to, and the destdir parameter with the location you'd like the ROMs to save to.
