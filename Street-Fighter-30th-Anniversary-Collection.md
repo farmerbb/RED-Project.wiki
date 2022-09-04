@@ -12,7 +12,7 @@ Relpace the srcdir parameter with the location that your collection is installed
 
 ## Output files and caveats
 
-To get the details about what the script extracts, run `python toolbox.py tasks details --task snk40`
+To get the details about what the script extracts, run `python toolbox.py tasks details --task sf30ac`
 
 This information is taken directly from the game-extraction-toolbox script.
 
