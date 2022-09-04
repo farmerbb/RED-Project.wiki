@@ -1,13 +1,12 @@
 The Street Fighter 30th Anniversary Collection contains various arcade versions of Street Fighter games released through the years. The collection can be purchased on Steam [here](https://store.steampowered.com/app/586200/Street_Fighter_30th_Anniversary_Collection/).
 
-Please note that all games in the collection can currently be extracted EXCEPT for the CPS2 games (Alpha, Alpha 2, and Alpha 3).
-
 ## ROM Extraction Instructions
 
-1. Download the sf30ac-extractor-mame scripts from https://github.com/ValadAmoleo/sf30ac-extractor
+1. Download the game-extraction-toolbox scripts from here https://github.com/shawngmc/game-extraction-toolbox
 
-2. Place the scripts in the installation folder of the collection.
+2. Run the toolbox.py script with the following parameters:
+`python toolbox.py tasks extract --srcdir "your game directory here" --destdir "your output folder here" --task sf30ac`
 
-3. Run the Convert.py script
+Relpace the srcdir parameter with the location that your collection is saved to, and the destdir parameter with the location you'd like the ROMs to save to.
 
-4. All the extractable ROMs will be in a folder named "roms" in the collections installation folder
+
