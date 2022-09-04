@@ -8,4 +8,4 @@ All of the games that come in this collection can be extracted.
 
 2. Place mmlc_extract.py in the folder of the collection containing Proteus.exe
 
-3. Run the Python script
+3. Run mmlc_extract.py
