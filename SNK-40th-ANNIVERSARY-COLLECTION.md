@@ -2,7 +2,7 @@ The SNK 40th ANNIVERSARY COLLECTION contains various SNK games release through t
 
 ## ROM Extraction Instructions
 
-1. Download the sf30ac-extractor-mame scripts from https://github.com/WydD/sf30ac-extractor
+1. Download the sf30ac-extractor scripts from https://github.com/WydD/sf30ac-extractor
 
 2. Place the scripts in the installation folder of the collection.
 
