@@ -1,4 +1,4 @@
-The SAMURAI SHODOWN NEOGEO COLLECTION contains various Samurai Shodown games release through the years. The collection can be purchased on Steam [here](https://store.steampowered.com/app/999660/SAMURAI_SHODOWN_NEOGEO_COLLECTION/).
+The SAMURAI SHODOWN NEOGEO COLLECTION contains various Samurai Shodown games released through the years. The collection can be purchased on Steam [here](https://store.steampowered.com/app/999660/SAMURAI_SHODOWN_NEOGEO_COLLECTION/).
 
 This tool does not seem to extract Samurai Shodown V, Samurai Shodown V Special, or Samurai Shodown V Perfect.
 
