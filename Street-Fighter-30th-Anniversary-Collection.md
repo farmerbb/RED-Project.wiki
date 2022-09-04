@@ -4,7 +4,7 @@ The Street Fighter 30th Anniversary Collection contains various arcade versions 
 
 1. Download the game-extraction-toolbox scripts from here https://github.com/shawngmc/game-extraction-toolbox
 
-2. Run the toolbox.py script with the following parameters:
+2. Run the toolbox.py script like so:
 
 `python toolbox.py tasks extract --srcdir "your game directory here" --destdir "your output folder here" --task sf30ac`
 
