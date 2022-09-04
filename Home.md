@@ -80,6 +80,7 @@ See also [this thread](https://steamcommunity.com/app/1118310/discussions/0/1643
 * Dreamcast SD Rip
 * Retrode (Sega Genesis, SNES, GB/GBC/GBA, ...)
 * Wii Virtual Console
+* [[Wii U Virtual Console]]
 
 ### Prototypes & Unreleased Games
 
