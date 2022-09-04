@@ -30,6 +30,7 @@ The **ROM Extraction Documentation Project (RED-Project)** serves to be a reposi
 * [[Irem Arcade Hits]] ([Mac App Store](https://apps.apple.com/us/app/irem-arcade-hits/id448636438), [Game Fools](https://www.gamefools.com/pc-games/irem-arcade-hits.html))
 * [Sega Mega Drive & Genesis Classics](https://github.com/farmerbb/RED-Project/wiki/Sega-Mega-Drive-&-Genesis-Classics) ([Steam](https://store.steampowered.com/bundle/13945/SEGA_Mega_Drive_and_Genesis_Classics/))
 * [[Arcade Game Series]] 3-in-1 Pack ([Steam](https://store.steampowered.com/sub/90320/))
+* [[Street Fighter 30th Anniversary Collection]] ([Steam](https://store.steampowered.com/app/586200/Street_Fighter_30th_Anniversary_Collection/))
 <!--
 * Neo Geo Classic Complete (Humble Bundle, Twitch Prime / GOG - partial)
 * Mega Man Legacy Collection (Steam)
