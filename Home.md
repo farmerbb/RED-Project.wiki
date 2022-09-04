@@ -74,13 +74,15 @@ See also [this thread](https://steamcommunity.com/app/1118310/discussions/0/1643
 * Game Boy Color (Daikatana)
 * SNES (Rock 'n Roll Racing)
 
+-->
 ### Ripping Games from Original Hardware / Media
 
+* [[Wii U Virtual Console]]
+<!--
 * CleanRip (Wii)
 * Dreamcast SD Rip
 * Retrode (Sega Genesis, SNES, GB/GBC/GBA, ...)
 * Wii Virtual Console
-* [[Wii U Virtual Console]]
 
 ### Prototypes & Unreleased Games
 
