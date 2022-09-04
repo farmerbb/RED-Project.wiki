@@ -1,0 +1,9 @@
+The SNK 40th ANNIVERSARY COLLECTION contains various SNK games release through the years. The collection can be purchased on Steam [here](https://store.steampowered.com/app/865940/SNK_40th_ANNIVERSARY_COLLECTION/).
+
+## ROM Extraction Instructions
+
+1. Download the sf30ac-extractor-mame scripts from https://github.com/WydD/sf30ac-extractor
+
+2. Place the scripts in the installation folder of the collection.
+
+3. Run the extract.py script
