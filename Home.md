@@ -89,7 +89,7 @@ See [this thread](https://www.gog.com/forum/general/roms_obtainable_on_gog_compe
 * CleanRip (Wii)
 * Dreamcast SD Rip
 * Retrode (Sega Genesis, SNES, GB/GBC/GBA, ...)
-* Wii Virtual Console
+* Wii Virtual Console (Updated fork of vcromclaim here https://github.com/JanErikGunnar/vcromclaim, has some special instructions for specific neogeo games)
 
 ### Prototypes & Unreleased Games
 
