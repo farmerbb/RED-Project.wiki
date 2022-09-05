@@ -33,6 +33,7 @@ The **ROM Extraction Documentation Project (RED-Project)** serves to be a reposi
 * [[Street Fighter 30th Anniversary Collection]] ([Steam](https://store.steampowered.com/app/586200/Street_Fighter_30th_Anniversary_Collection/))
 * [[SNK 40th ANNIVERSARY COLLECTION]] ([Steam](https://store.steampowered.com/app/865940/SNK_40th_ANNIVERSARY_COLLECTION/))
 * [[SAMURAI SHODOWN NEOGEO COLLECTION]] ([Steam](https://store.steampowered.com/app/999660/SAMURAI_SHODOWN_NEOGEO_COLLECTION/))
+* [[COLLECTION of SaGa FINAL FANTASY LEGEND]] ([Steam](https://store.steampowered.com/app/1642620/COLLECTION_of_SaGa_FINAL_FANTASY_LEGEND/))
 <!--
 * Neo Geo Classic Complete (Humble Bundle, Twitch Prime / GOG - partial)
 * Mega Man Legacy Collection (Steam)
