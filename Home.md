@@ -36,9 +36,7 @@ The **ROM Extraction Documentation Project (RED-Project)** serves to be a reposi
 * [[COLLECTION of SaGa FINAL FANTASY LEGEND]] ([Steam](https://store.steampowered.com/app/1642620/COLLECTION_of_SaGa_FINAL_FANTASY_LEGEND/))
 <!--
 * Neo Geo Classic Complete (Humble Bundle, Twitch Prime / GOG - partial)
-* Mega Man Legacy Collection (Steam)
 * Sega Classics (Palm OS)
-* SNK 40th Anniversary Collection (Steam)
 * The Disney Afternoon Collection (Steam)
 
 ### Game ROMs Sold on Steam
@@ -64,7 +62,7 @@ See also [this thread](https://steamcommunity.com/app/1118310/discussions/0/1643
 <!--
 * Animal Crossing (GameCube)
 * Metroid Prime (GameCube)
-* Sonic Adventure DX (GameCube)
+* Sonic Adventure DX (GameCube/Steam)
 -->
 * [[Super Smash Bros. Brawl]] (Wii)
 * [[Arcade1Up Firmware Updates]]
