@@ -47,6 +47,10 @@ The **ROM Extraction Documentation Project (RED-Project)** serves to be a reposi
 * Wonder Boy - The Dragon's Trap
 
 See also [this thread](https://steamcommunity.com/app/1118310/discussions/0/1643168364654032851/).
+
+### Game ROMs Sold on GOG
+
+See [this thread](https://www.gog.com/forum/general/roms_obtainable_on_gog_compendium).
 -->
 
 ### Standalone Games
