@@ -82,6 +82,7 @@ See also [this thread](https://steamcommunity.com/app/1118310/discussions/0/1643
 ### Ripping Games from Original Hardware / Media
 
 * [[Wii U Virtual Console]]
+* [[PS1 Classics]]
 <!--
 * CleanRip (Wii)
 * Dreamcast SD Rip
