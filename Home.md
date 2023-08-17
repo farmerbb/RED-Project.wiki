@@ -34,6 +34,7 @@ The **ROM Extraction Documentation Project (RED-Project)** serves to be a reposi
 * [Sega Mega Drive & Genesis Classics](https://github.com/farmerbb/RED-Project/wiki/Sega-Mega-Drive-&-Genesis-Classics) ([Steam](https://store.steampowered.com/app/34270/SEGA_Mega_Drive_and_Genesis_Classics/))
 * [[SNK 40th ANNIVERSARY COLLECTION]] ([Steam](https://store.steampowered.com/app/865940/SNK_40th_ANNIVERSARY_COLLECTION/), [GOG](https://www.gog.com/en/game/snk_40th_anniversary_collection_copy3))
 * [[Street Fighter 30th Anniversary Collection]] ([Steam](https://store.steampowered.com/app/586200/Street_Fighter_30th_Anniversary_Collection/))
+* [[Videopac Collection 1]] ([Steam](https://store.steampowered.com/app/2193100/Videopac_Collection_1/))
 <!--
 * Neo Geo Classic Complete (Humble Bundle, Twitch Prime / GOG - partial)
 * Sega Classics (Palm OS)
