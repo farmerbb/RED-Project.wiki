@@ -1,4 +1,4 @@
-The **Contra Anniversary Collection** contains several different Contra titles for the Game Boy, NES, SNES and Sega Genesis, as well as various bonus content.  The collection can be purchased on Steam [here](https://store.steampowered.com/app/1018020/Contra_Anniversary_Collection/).
+The **Contra Anniversary Collection** contains several different Contra titles for the Game Boy, NES, SNES and Sega Genesis, as well as various bonus content.  The collection can be purchased on Steam [here](https://store.steampowered.com/app/1018020/Contra_Anniversary_Collection/) and on GOG [here](https://www.gog.com/game/contra_anniversary_collection).
 
 All of the console games included in this collection can be extracted.  The arcade version of Contra is not extracted using these instructions, however, the files are contained inside the game.exe and could, theoretically, be extracted using a hex editor.
 
@@ -24,6 +24,22 @@ Linux:
 `./MArchiveBatchTool fullunpack --keep alldata.psb.m zlib 25G/xpvTbsb+6 64`
 
 5. When finished, the ROMs will be located inside of the "alldata.psb.m_extracted\system\roms" folder.
+
+Extracted games include:
+
+- Contra (NES; JP & US versions)
+- Super Contra (NES; JP)
+- Super C (NES; US)
+- Probotector II (NES; PAL)
+- Contra: Hard Cops (NES; US)
+- Contra: The Hard Cops (NES; JP)
+- Probotector (NES; PAL)
+- Contra III (SNES; US)
+- Contra Spirits (SNES; JP)
+- Super Probotector (SNES; PAL)
+- Operation C (Mega Drive/Genesis; US)
+- Contra (Mega Drive/Genesis; JP)
+- Probotector (Mega Drive/Genesis; PAL)
 
 ## DAT File
 
