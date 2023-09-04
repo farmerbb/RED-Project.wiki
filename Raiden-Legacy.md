@@ -1,10 +1,10 @@
-**Raiden Legacy** contains four arcade games from the Raiden series.  The collection can be purchased on Steam [here](https://store.steampowered.com/app/407600/Raiden_Legacy__Steam_Edition/), as well as on Google Play [here](https://play.google.com/store/apps/details?id=com.dotemu.raidenlegacy) and Amazon Appstore [here](https://www.amazon.com/DotEmu-Raiden-Legacy/dp/B00ANJ7O6G/).
+**Raiden Legacy** contains four arcade games from the Raiden series.  The collection can be purchased on Steam [here](https://store.steampowered.com/app/407600/Raiden_Legacy__Steam_Edition/), as well as on GOG [here](https://www.gog.com/en/game/raiden_legacy), Google Play [here](https://play.google.com/store/apps/details?id=com.dotemu.raidenlegacy) and Amazon Appstore [here](https://www.amazon.com/DotEmu-Raiden-Legacy/dp/B00ANJ7O6G/).
 
 All four games in this compilation can be extracted, and all except Raiden Fighters can be run using the latest version of MAME (or the "MAME - Current" core in RetroArch). The original Raiden game also runs in FinalBurn Neo, but with graphical glitches.
 
 ## ROM Extraction Instructions
 
-### Steam Version
+### Steam and GOG Versions
 
 These instructions are for a Debian-based Linux distro.  For Windows, follow these instructions using WSL.
 
