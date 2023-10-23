@@ -1,6 +1,6 @@
 ![image](https://github.com/farmerbb/RED-Project/assets/769861/2016b16f-4dfb-4b60-bdcc-4a33fe60ebd5)
 
-The **Sega Genesis Flashback**, built by AtGames, contains 45 games developed for the Sega Genesis, 6 games developed for the Sega Master System, and 5 for the Sega Game Gear, as well as a number of native "bonus" games.
+The **Sega Genesis Flashback**, built by AtGames, contains 45 games developed for the Sega Genesis, 14 games developed for the Sega Master System, and 7 for the Sega Game Gear, as well as a number of native "bonus" games.
 
 A full list of games is visible on the [Sega Retro](https://segaretro.org/Sega_Mega_Drive_Flashback) wiki.
 
@@ -12,4 +12,6 @@ A full list of games is visible on the [Sega Retro](https://segaretro.org/Sega_M
 
 3. Plug a mini USB cable in the socket to the right of the PCB at the back of the unit.
 
-4. TODO write about where the files are and can be copied using `adb pull /system/atgames/...`
+4. Copy all the ROM files using `adb pull /system/atgames/Genesis/ .`
+
+5. All the ROM files, including those of the native non-SEGA bonus games, will be in the `Genesis` directory, compressed using `gzip`.
