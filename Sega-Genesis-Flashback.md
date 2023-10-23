@@ -10,8 +10,10 @@ A full list of games is visible on the [Sega Retro](https://segaretro.org/Sega_M
 
 2. Unscrew the 7 Phillips screws from the bottom of the console, 2 in the middle visible, 4 under the rubber feet, and one underneath the product label (to the middle right of it).
 
-3. Plug a mini USB cable in the socket to the right of the PCB at the back of the unit.
+3. Plug a mini USB cable in the socket to the right of the PCB at the back of the unit. You might need to unscrew the 4 screws holding the board in place depending on the cable used.
 
-4. Copy all the ROM files using `adb pull /system/atgames/Genesis/ .`
+4. Check that the device is detected by the system by running `adb devices`. If it does not appear, verify the `adb` installation as well as the USB connection.
 
-5. All the ROM files, including those of the native non-SEGA bonus games, will be in the `Genesis` directory, compressed using `gzip`.
+5. Copy all the ROM files using `adb pull /system/atgames/Genesis/ .`
+
+6. All the ROM files, including those of the native non-SEGA bonus games, will be in the `Genesis` directory, compressed using `gzip`. Sega Master System games will end in `.sms.gz`, Sega Game Gear games with `.gg.gz` and Genesis games will be mixed with native games as `.bin.gz`.
