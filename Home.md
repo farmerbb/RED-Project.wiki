@@ -14,6 +14,7 @@ The **ROM Extraction Documentation Project (RED-Project)** serves to be a reposi
 
 * [[PlayStation Classic]]
 * [[Sega Genesis Mini]]
+* [[Sega Genesis Flashback]]
 
 ### Game Compilations
 
