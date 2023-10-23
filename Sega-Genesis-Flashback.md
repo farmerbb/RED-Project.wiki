@@ -1,0 +1,15 @@
+![image](https://github.com/farmerbb/RED-Project/assets/769861/2016b16f-4dfb-4b60-bdcc-4a33fe60ebd5)
+
+The **Sega Genesis Flashback**, built by AtGames, contains 45 games developed for the Sega Genesis, 6 games developed for the Sega Master System, and 5 for the Sega Game Gear, as well as a number of native "bonus" games.
+
+A full list of games is visible on the [Sega Retro](https://segaretro.org/Sega_Mega_Drive_Flashback) wiki.
+
+## ROM Extraction Instructions
+
+1. Set up `adb` (the [Android Debug Bridge](https://en.wikipedia.org/wiki/Android_Debug_Bridge#Setup)) client on your system.
+
+2. Unscrew the 7 Phillips screws from the bottom of the console, 2 in the middle visible, 4 under the rubber feet, and one underneath the product label (to the middle right of it).
+
+3. Plug a mini USB cable in the socket to the right of the PCB at the back of the unit.
+
+4. TODO write about where the files are and can be copied using `adb pull /system/atgames/...`
