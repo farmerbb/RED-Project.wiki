@@ -27,6 +27,12 @@ Linux:
 ```
 ./MArchiveBatchTool fullunpack --keep alldata.psb.m zlib 25G/xpvTbsb+6 64
 ```
+- alternative Linux method using docker to ensure a compatible dotnet version:
+```sh
+# extract the "MArchiveBatchTool-linux-x64.zip" file and `cd` into its folder, then:
+docker run --rm -it -v ./:/home/app/ -w /home/app mcr.microsoft.com/dotnet/runtime:7.0 bash -c './MArchiveBatchTool fullunpack --keep alldata.psb.m zlib 25G/xpvTbsb+6 64'
+```
+
 
 5. When finished, the ROMs will be located inside of the "alldata.psb.m_extracted\system\roms" folder.
 
