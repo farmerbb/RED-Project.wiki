@@ -1,6 +1,6 @@
 **Irem Arcade Hits** contains 18 arcade games produced by Irem.  The collection can be purchased on the Mac App Store [here](https://apps.apple.com/us/app/irem-arcade-hits/id448636438), with the Windows version available for download from Game Fools [here](https://www.gamefools.com/pc-games/irem-arcade-hits.html) (purchase) or [here](http://games1.gamefools.com/downloads/installers/IremArcadeHitsInstaller.exe) (trial version; contains all ROMs).
 
-All 18 games in this compilation can be extracted and run using FinalBurn Neo.
+All 18 games in this compilation can be extracted and run using FinalBurn Neo, though some fail to run with latest version. All roms appear to boot and run with mame 0.170.
 
 ## ROM Extraction Instructions
 
