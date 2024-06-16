@@ -1,11 +1,40 @@
-Use offzip.exe to deflate the compressed roms contained in 0CLASSIC folder in the game iso.
+Create the folder you want to place the roms.
 
-Details in the thread below:
+Mount the game ISO using WinCDEmu.
 
-https://gamebanana.com/tuts/12861
+Copy all the .SR files from the 0CLASSIC folder inside the ISO into the folder you created.
 
-Alternatively, use quickbms with the following script which will cleanly extract and decompress
-a rom file from the specified .SR archive found in the ISO:
+Place quickbms.exe into the same folder.
+
+Save the following as extract_sgc_roms.bat in the same folder:
+
+```
+@echo off
+setlocal enabledelayedexpansion
+
+rem Path to QuickBMS executable
+set quickbms_path="quickbms.exe"
+
+rem Path to your BMS script
+set bms_script="sr.bms"
+
+rem Path to the directory containing .SR files
+set sr_directory="."
+
+rem Output directory
+set output_directory="roms"
+
+rem Loop through all .SR files in the directory
+for %%f in (%sr_directory%\*.SR) do (
+    echo Processing %%f
+    %quickbms_path% %bms_script% "%%f" %output_directory%
+)
+
+echo All files processed.
+pause
+```
+
+Save the following as sr.bms in the same folder:
 
 ```
 # Extract Genesis rom files from .SR archives found in
@@ -40,3 +69,9 @@ for i = 0 < FILES
     endif
 next i
 ```
+
+Finally double click extract_sgc_roms.bat to run the extraction which will prompt you to create the roms folder and proceed to extract all the roms.
+
+Alternatively, you can use offzip.exe to deflate the compressed roms contained in 0CLASSIC folder following the instructions below (but it's much more manual work and messy):
+
+https://gamebanana.com/tuts/12861
