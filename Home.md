@@ -60,6 +60,7 @@ See [this thread](https://www.gog.com/forum/general/roms_obtainable_on_gog_compe
 
 * [[R-Type]] ([Google Play](https://play.google.com/store/apps/details?id=com.dotemu.rtype), [Amazon Appstore](https://www.amazon.com/DotEmu-R-Type/dp/B005NA3B8U/))
 * [[R-Type II]] ([Google Play](https://play.google.com/store/apps/details?id=com.dotemu.rtype2), [Amazon Appstore](https://www.amazon.com/DotEmu-R-TYPE-II/dp/B00I9GS27K/))
+* [[Sega Vintage Collection (XBLA)]]
 <!--
 * Neo Geo games
 -->
