@@ -89,6 +89,8 @@ See [this thread](https://www.gog.com/forum/general/roms_obtainable_on_gog_compe
 
 * [[Wii U Virtual Console]]
 * [[PS1 Classics]]
+* [[Xbox Classics on Xbox360]]
+
 <!--
 * CleanRip (Wii)
 * Dreamcast SD Rip
