@@ -56,26 +56,26 @@ These instructions are for a Debian-based Linux distro. For Windows, follow thes
 
 2. Ensure that the required dependencies are installed by running:
 
-`sudo apt install python2 git`
+`sudo apt install python3 git`
 
 3. Download the vcromclaim scripts by running:
 
-`git clone https://github.com/Plombo/vcromclaim`
+`git clone https://github.com/JanErikGunnar/vcromclaim.git
 
 4. Run the following three commands in order to extract the ROMs:
 
-`python2 vcromclaim/snesrestore.py P-HBFE/files/content5/JAAE.rom P-HBFE/files/content5/JAAE.pcm Super\ Mario\ World.sfc`
+`python3 vcromclaim/snesrestore.py P-HBFE/files/content5/JAAE.rom P-HBFE/files/content5/JAAE.pcm Super\ Mario\ World.sfc`
 
-`python2 vcromclaim/snesrestore.py P-HBGE/files/content5/JACE.rom P-HBGE/files/content5/JACE.pcm F-Zero.sfc`
+`python3 vcromclaim/snesrestore.py P-HBGE/files/content5/JACE.rom P-HBGE/files/content5/JACE.pcm F-Zero.sfc`
 
-`python2 vcromclaim/snesrestore.py P-HBIE/files/content5/JAVE.rom P-HBIE/files/content5/JAVE.pcm Super\ Metroid.sfc`
+`python3 vcromclaim/snesrestore.py P-HBIE/files/content5/JAVE.rom P-HBIE/files/content5/JAVE.pcm Super\ Metroid.sfc`
 
 ### N64 ROMs
 
 1. Browse to both of the following files, then copy / rename them using a `.z64` extension:
 
 * `P-HBKE/files/rom` (The Legend of Zelda - Ocarina of Time)
-* `P-HBLE/files/rom` (Star Fox 64)
+* `P-HBLE/files/rom` (Star Fox 64 / Lylat Wars)
 
 ## DAT Files
 
