@@ -60,7 +60,7 @@ These instructions are for a Debian-based Linux distro. For Windows, follow thes
 
 3. Download the vcromclaim scripts by running:
 
-`git clone https://github.com/JanErikGunnar/vcromclaim.git
+`git clone https://github.com/JanErikGunnar/vcromclaim.git`
 
 4. Run the following three commands in order to extract the ROMs:
 
