@@ -27,19 +27,20 @@ Linux:
 
 Extracted games include:
 
-- Contra (NES; JP & US versions)
-- Super Contra (NES; JP)
-- Super C (NES; US)
-- Probotector II (NES; PAL)
-- Contra: Hard Cops (NES; US)
-- Contra: The Hard Cops (NES; JP)
-- Probotector (NES; PAL)
-- Contra III (SNES; US)
-- Contra Spirits (SNES; JP)
-- Super Probotector (SNES; PAL)
-- Operation C (Mega Drive/Genesis; US)
-- Contra (Mega Drive/Genesis; JP)
-- Probotector (Mega Drive/Genesis; PAL)
+- Contra (Japan) (Game Boy)
+- Operation C (USA) (Game Boy)
+- Probotector (Europe) (Game Boy)
+- Contra: Hard Corps (USA) (Genesis/Mega Drive)
+- Contra: The Hard Corps (Japan) (Genesis/Mega Drive)
+- Probotector (Europe) (Genesis/Mega Drive)
+- Contra (Japan) (NES)
+- Contra (USA) (NES)
+- Probotector II - Return of the Evil Forces (Europe) (NES)
+- Super C (USA) (NES)
+- Super Contra (Japan) (NES)
+- Contra III - The Alien Wars (USA) (SNES)
+- Contra Spirits (Japan) (SNES)
+- Super Probotector - Alien Rebels (Europe) (SNES)
 
 ## DAT File
 
