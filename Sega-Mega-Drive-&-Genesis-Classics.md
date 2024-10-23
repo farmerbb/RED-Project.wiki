@@ -2,7 +2,7 @@
 
 This collection contains two separate, mostly overlapping, sets of ROMs.  One set is contained in a folder on-disk, readily available to play in a third-party emulator.  The other set requires a third-party tool to extract the ROMs out of their proprietary containers.  Each set contains ROM variants not present in the other set.
 
-This collection was also released on disc in Europe in 4 volumes ([volume 1](https://segaretro.org/Sega_Mega_Drive_Classic_Collection_Volume_1), [volume 2](https://segaretro.org/Sega_Mega_Drive_Classic_Collection_Volume_2), [volume 3](https://segaretro.org/Sega_Mega_Drive_Classic_Collection_Volume_3), [volume 4](https://segaretro.org/Sega_Mega_Drive_Classic_Collection_Volume_4)), and altogether in the US and Europe under the name [Sega Mega Drive/Genesis Classic Collection Gold Edition](https://segaretro.org/Sega_Mega_Drive_Classic_Collection_Gold_Edition).
+This collection was also released on disc in Europe in 4 volumes ([volume 1](https://segaretro.org/Sega_Mega_Drive_Classic_Collection_Volume_1), [volume 2](https://segaretro.org/Sega_Mega_Drive_Classic_Collection_Volume_2), [volume 3](https://segaretro.org/Sega_Mega_Drive_Classic_Collection_Volume_3), [volume 4](https://segaretro.org/Sega_Mega_Drive_Classic_Collection_Volume_4)), and altogether in the US and Europe under the name [Sega Mega Drive/Genesis Classic Collection Gold Edition](https://segaretro.org/Sega_Mega_Drive_Classic_Collection_Gold_Edition). For the Classis Gold Edition you may need to use [QuickBMS](https://aluigi.altervista.org/quickbms.htm) to extract the PAK files instead of PscdPack, as described on [pcgamingwiki](https://www.pcgamingwiki.com/wiki/Sega_Mega_Drive_and_Genesis_Classics).
 
 ## ROM Extraction Instructions
 
