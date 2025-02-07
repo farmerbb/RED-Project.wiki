@@ -27,5 +27,5 @@ Linux:
 
 5. When finished, the ROMs will be located inside of the "alldata.psb.m_extracted\system\roms" folder.
 
-```
+## 
 Additional discussion can be found here: https://github.com/farmerbb/RED-Project/issues/122
