@@ -4,7 +4,19 @@ All of the console games included in this collection can be extracted.  The arca
 
 ## ROM Extraction Instructions
 
-1. Download and install .NET Core from https://dotnet.microsoft.com/download
+### Automatic Method (Windows/Wine only)
+1. Download and install [.NET Core](https://dotnet.microsoft.com/download).
+
+2. Download [Contra Anniversary Collection ROM Extractor](https://archive.org/details/CONTRA_AC_ROM_EXTRACT).
+
+3. Extract the contents of the .7z archive into the game's directory.
+
+4. Run Extract.bat and wait until the command prompt disappears.
+
+5. Run Clean.bat to cleanup the game's directory.
+
+### Manual Method
+1. Download and install [.NET Core](https://dotnet.microsoft.com/download).
 
 2. Download MArchiveBatchTool from one of these links:
 
