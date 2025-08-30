@@ -4,14 +4,26 @@ All of the games that come in this collection can be extracted.  (The English lo
 
 ## ROM Extraction Instructions
 
-1. Download and install .NET Core from https://dotnet.microsoft.com/download
+### Automatic Method (Windows/Wine only)
+1. Download and install [.NET Core](https://dotnet.microsoft.com/download).
+
+2. Download [Castlevania Anniversary Collection ROM Extractor](https://archive.org/details/CASTLEVANIA_AC_ROM_EXTRACT).
+
+3. Extract the contents of the .7z archive into the game's directory.
+
+4. Run Extract.bat and wait until the command prompt disappears.
+
+5. Run "Clean.bat" to cleanup the game's directory.
+
+### Manual Method
+1. Download and install [.NET Core](https://dotnet.microsoft.com/download).
 
 2. Download MArchiveBatchTool from one of these links:
 
 * [Windows](https://github.com/farmerbb/RED-Project/releases/download/tools/MArchiveBatchTool-win-x64.zip)
 * [Linux](https://github.com/farmerbb/RED-Project/releases/download/tools/MArchiveBatchTool-linux-x64.zip)
 
-3. Extract the zip file and copy alldata.bin and alldata.psb.m from your Castlevania Anniversary Collection install into the extracted directory.
+3. Extract the .zip archive and copy alldata.bin and alldata.psb.m from your Castlevania Anniversary Collection install into the extracted directory.
 
 4. Now, open up a command prompt (or shell) inside the MArchiveBatchTool folder, and run this command:
 
@@ -29,7 +41,7 @@ Linux:
 
 ### Kid Dracula Save Data
 
-In order for Kid Dracula to be playable on standard NES emulators, an additional file containing SRAM data for the game needs to be extracted.
+In order for Kid Dracula to be playable on standard NES emulators, an additional file containing SRAM data for the game needs to be extracted. Needed only for the manual method, as the automatic one does that step by itself.
 
 1. Download the Swiss File Knife program:
 
