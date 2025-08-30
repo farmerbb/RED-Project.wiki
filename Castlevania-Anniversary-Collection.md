@@ -13,7 +13,7 @@ All of the games that come in this collection can be extracted.  (The English lo
 
 4. Run Extract.bat and wait until the command prompt disappears.
 
-5. Run "Clean.bat" to cleanup the game's directory.
+5. Run Clean.bat to cleanup the game's directory.
 
 ### Manual Method
 1. Download and install [.NET Core](https://dotnet.microsoft.com/download).
