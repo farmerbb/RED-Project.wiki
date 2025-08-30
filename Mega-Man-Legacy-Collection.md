@@ -4,13 +4,23 @@ All of the games that come in this collection can be extracted.
 
 ## ROM Extraction Instructions
 
+### Automatic Method (Windows/Wine only)
+1. Download [Mega Man: Legacy Collection ROM Extractor](https://archive.org/details/MMLC_ROM_EXTRACT).
+
+2. Extract the contents of the .7z archive into the game's directory.
+
+3. Run Extract.bat and wait until the command prompt disappears.
+
+4. Run Clean.bat to cleanup the game's directory.
+
+### Manual Method
 1. Download the game-extraction-toolbox scripts from here https://github.com/shawngmc/game-extraction-toolbox
 
 2. Run the toolbox.py script like so:
 
 `python toolbox.py tasks extract --srcdir "your game directory here" --destdir "your output folder here" --task mmlc1`
 
-Relpace the srcdir parameter with the location that your collection is installed to, and the destdir parameter with the location you'd like the ROMs to save to.
+(Relpace the srcdir parameter with the location that your collection is installed to, and the destdir parameter with the location you'd like the ROMs to save to)
 
 ## Output files and caveats
 
